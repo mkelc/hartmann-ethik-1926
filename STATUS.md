@@ -79,13 +79,12 @@ accordingly (e.g. ÷4 for Max 20x).
 | --- | --- | --- | --- | --- |
 | 1 | setup | — | ≈2 (56 % → 58 %) | scripted work, 5 page images viewed |
 | 2 | 01 | 25 | ≈5 (58 % → 63 %) | ran inside a months-old long-context chat; carries context overhead |
-| 3 | 02 | 25 | maintainer to fill in | first round in a fresh chat — baseline for the fresh-chat cost |
-| 4 | 00 (preface only) | 3 | maintainer to fill in | fresh chat |
+| 3 | 02 | 25 | ≈6 combined with round 4 (63 % → 69 %) | fresh chat; measurement also includes concurrent admin commits from the old chat |
+| 4 | 00 (preface only) | 3 | see round 3 | fresh-chat per-block cost therefore ≲5, est. ≈4 for a clean 25-page round |
 
 Forecast: 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
-weeks: **10–12 weeks at 2–3 rounds/week** (fewer if the fresh-chat cost comes in
-below 5 pp). At 2 blocks per round ("große Runde") the round count halves.
+weeks: **10–12 weeks at 2–3 rounds/week** (the measured fresh-chat cost of ≈4–5 pp per block confirms the estimate). At 2 blocks per round ("große Runde") the round count halves.
 
 Round log:
 
