@@ -52,7 +52,7 @@ doubt itself goes into an issue rather than into silent judgment calls.
 - **Footnotes** use Markdown footnote syntax keyed by page and number: `[^p123n1]`.
   The footnote text is placed at the end of the paragraph block in which the reference
   occurs.
-- Quotation marks as printed (`„…"`), dashes as printed (–/—).
+- Quotation marks as printed (`„…“`), dashes as printed (–/—).
 
 ## 4. Editorial interventions
 
