@@ -69,13 +69,23 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 
 ## Velocity
 
-Measured from Round 3 onward: pages per round, share of weekly budget per round,
-forecast.
+Cost basis for all figures: percentage points of the **frontier-model weekly
+allowance on a Claude Max 5x subscription** (the model-specific cap, itself limited
+to 50 % of the plan's total weekly limit), read off the maintainer's usage screen
+before/after each round. Figures from other plan tiers are not comparable — scale
+accordingly (e.g. ÷4 for Max 20x).
 
-| Round | Blocks | Printed pages | Share of weekly budget | Forecast |
+| Round | Blocks | Printed pages | Cost (pp of Max-5x model allowance) | Note |
 | --- | --- | --- | --- | --- |
-| 3 | 02 | 25 | not visible from inside the session — maintainer to fill in | 696 body pages + 18 front-matter pages left = 29 blocks; at 1 block per round 29 rounds, at 2 per round ("große Runde") 15 |
-| 4 | 00 (preface only) | 3 | not visible from inside the session — maintainer to fill in | unchanged: 696 body pages (28 blocks) + 15 front-matter pages (title, contents) left |
+| 1 | setup | — | ≈2 (56 % → 58 %) | scripted work, 5 page images viewed |
+| 2 | 01 | 25 | ≈5 (58 % → 63 %) | ran inside a months-old long-context chat; carries context overhead |
+| 3 | 02 | 25 | maintainer to fill in | first round in a fresh chat — baseline for the fresh-chat cost |
+| 4 | 00 (preface only) | 3 | maintainer to fill in | fresh chat |
+
+Forecast: 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
+left. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
+weeks: **10–12 weeks at 2–3 rounds/week** (fewer if the fresh-chat cost comes in
+below 5 pp). At 2 blocks per round ("große Runde") the round count halves.
 
 Round log:
 
