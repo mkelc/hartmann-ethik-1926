@@ -9,7 +9,7 @@
 - 764 PDF pages; embedded Google OCR layer of good quality, extracted unmodified to
   `ocr/0001.txt … ocr/0764.txt` (raw layer, never edited).
 - **Pagination map (verified):** printed page N = PDF page N + 18.
-  Front matter PDF 1–18 (printed III–XX: title, preface V–VII, contents IX–XX;
+  Front matter PDF 1–18 (printed III–XX: title, preface V–VII, VIII blank (PDF 6, confirmed by the maintainer 2026-12-16), contents IX–XX;
   half-title I/II not in scan). Body printed 1–746 = PDF 19–764.
 - **Completeness: confirmed.** 384 pages verified via OCR running heads (offset
   uniform, printed range 1–746 fully covered); anchors checked visually against the
