@@ -86,6 +86,16 @@ errors to watch for during proofreading:
 | Library stamps/handwriting read as text | `346503 JUL 17 1929` | delete |
 | Line-order glitches around dashes | — | restore sentence order from scan |
 | Words run together in gesperrt passages | `Worandennleben` | `Woran denn leben` |
+| `tz` read as `h`/`g`/`b`/`ß`, often yielding a *valid* word | `ersehen`, `einsehen`, `ansehen`, `Gegensäge`, `plöglich`, `Gesebeserkenntnis`, `Schäße` | `ersetzen`, `einsetzen`, `ansetzen`, `Gegensätze`, `plötzlich`, `Gesetzeserkenntnis`, `Schätze` |
+| `ſ`/`f` confusion yielding a *valid* word (check the sense, then the crossbar) | `ausgehen`, `Aussehen`, `reist`, `herauslangen`, `ausgelesen` | `aufgehen`, `Aufsehen`, `reift`, `herauflangen`, `aufgelesen` |
+| `ck` read as `ď`/`c`/`ct`, `k` as `f` | `zurüď`, `Ausdruď`, `erwect`, `Zwede`, `Wellenfreisen` | `zurück`, `Ausdruck`, `erweckt`, `Zwecke`, `Wellenkreisen` |
+| Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q` | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann` |
+| Inter-word spaces lost in tightly set lines (not only in Sperrdruck) | `dermenschlichen`, `Wohat`, `imWertgefühl unsererZeit` | `der menschlichen`, `Wo hat`, `im Wertgefühl unserer Zeit` |
+| Running heads, page numbers and signature marks read as body text | `3. Kap. Der berechtigte Sinn des Normativen. 29`, `Hartmann, Ethik. 3`, `3*` | delete (page number goes into the `{p. N}` marker) |
+| Dashes read as `-`, dropped, or the phrase between a dash pair torn out onto separate lines | `das Bewußtsein des und damit … Gebotes -`, `kontemplativ, so ist` | restore `—` and word order from scan |
+| Quotation marks: opening `„` lost or read as `,,`; closing mark detached | `ihre geltenden Wahrheiten"`, `,,Lehre "` | `„geltenden Wahrheiten“`, `„Lehre“` |
+| Footnote markers fused with the word or lost; footnote text run into the body | `zustande1)`, `wird²)` | `zustande[^p49n1]`, footnote text after the paragraph |
+| Antiqua not distinguished from Fraktur | `a priori`, `posterius`, `cf.` | `[a priori]{.antiqua}` etc. — check every Latin word on the image |
 
 ## 6. File layout
 

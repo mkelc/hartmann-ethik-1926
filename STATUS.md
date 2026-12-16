@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 2 (proofreading) — ready to start · **Last update:** 2026-12-16 (Round 1)
+**Phase:** 2 (proofreading) — in progress, 2 of 31 blocks proofread (pp. 1–50) · **Last update:** 2026-12-16 (Round 3)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -37,7 +37,7 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | --- | --- | --- | --- | --- | --- |
 | 00 | III–XX (front matter) | 1–18 | #1 | open | — |
 | 01 | 1–25 | 19–43 | #2 | proofread | Claude |
-| 02 | 26–50 | 44–68 | #3 | open | — |
+| 02 | 26–50 | 44–68 | #3 | proofread | Claude |
 | 03 | 51–75 | 69–93 | #4 | open | — |
 | 04 | 76–100 | 94–118 | #5 | open | — |
 | 05 | 101–125 | 119–143 | #6 | open | — |
@@ -70,9 +70,16 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 ## Velocity
 
 Measured from Round 3 onward: pages per round, share of weekly budget per round,
-forecast. Round log:
+forecast.
+
+| Round | Blocks | Printed pages | Share of weekly budget | Forecast |
+| --- | --- | --- | --- | --- |
+| 3 | 02 | 25 | not visible from inside the session — maintainer to fill in | 696 body pages + 18 front-matter pages left = 29 blocks; at 1 block per round 29 rounds, at 2 per round ("große Runde") 15 |
+
+Round log:
 
 | Round | Date | Work done |
 | --- | --- | --- |
 | 1 | 2026-12-16 | Pagination map + completeness check, OCR extraction (764 files), guidelines approved, 31 block issues, this table |
 | 2 | 2026-12-16 | Block 01 proofread (pp. 1–25, 25 pages): `text/010-einleitung.md` (complete Einleitung) + `text/100-teil1-abschnitt1.md` (ch. 1, ch. 2 a–d partial). Zero print errors found — corrections ledger still empty. Proofreading at 200 dpi (120 dpi insufficient for Sperrdruck). ~30 OCR errors/page-block corrected, dominant patterns: tz→z/s/k (`gesest`, `Saz`), ck→d/đ (`erweden`, `aufdeđen`), lost Sperrdruck, A→M/Æ (`Mernächsten`, `Aten`) |
+| 3 | 2026-12-16 | Block 02 proofread (pp. 26–50, 25 pages): end of I. Abschnitt (ch. 2 d rest, ch. 3) appended to `text/100-teil1-abschnitt1.md`; new `text/110-teil1-abschnitt2.md` with II. Abschnitt ch. 4, 5 and ch. 6 a–d (partial; last sentence continues on p. 51). Pages rendered at 300 dpi, read in half-page crops, doubtful spots re-read at 2× zoom; word-level diff against `ocr/` reviewed (≈130 OCR corrections, all accounted for). **First 4 misprints of the 1926 printing** logged in `CORRECTIONS.md` (pp. 26, 31, 32, 36). 10 new systematic OCR patterns added to guidelines section 5. Open readings in issue #32. Block 01's closing fragment (p. 25) joined with its continuation on p. 26; footnote `p25n1` now follows the completed paragraph |
