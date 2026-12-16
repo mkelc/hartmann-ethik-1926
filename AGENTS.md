@@ -32,8 +32,10 @@ binding transcription rules — **read the guidelines before touching any text.*
    ```
 3. Take the block's raw text from `ocr/`, proofread it **word by word against the page
    images**, and write the result into the block's file in `text/`, applying
-   `TRANSCRIPTION_GUIDELINES.md` exactly (page markers, Sperrdruck → italics,
-   hyphenation rejoined, corrections logged in `CORRECTIONS.md`).
+   `TRANSCRIPTION_GUIDELINES.md` exactly (page markers, Sperrdruck → `*…*`,
+   Antiqua → `[…]{.antiqua}`, hyphenation rejoined, corrections logged in
+   `CORRECTIONS.md`). Render page images at 200 dpi minimum — Sperrdruck is not
+   reliably visible below that.
 4. Run the consistency checks in `build/` (once available) before committing.
 5. Commit as `Block NN: pp. X–Y proofread`; open **one PR per block**. Note systematic
    findings (recurring OCR errors, odd typography) in the block issue.

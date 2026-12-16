@@ -27,11 +27,17 @@ doubt itself goes into an issue rather than into silent judgment calls.
 
 - Long s (`ſ`) → `s`. All Fraktur ligatures (ch, ck, tz, ſt, …) are resolved to their
   plain letter sequences.
-- **Spaced-out emphasis (Sperrdruck) → *italics*.** Fraktur marks emphasis by letter
-  spacing; we render it as Markdown emphasis: `*gesperrt*`.
-- **Antiqua passages** (foreign words and some names are set in Antiqua within the
-  Fraktur text) are transcribed plainly, without special markup. This information loss is
-  accepted and documented here once; modern typesetting absorbs these words naturally.
+- **Spaced-out emphasis (Sperrdruck) → `*…*`.** Fraktur marks emphasis by letter
+  spacing; in the Markdown source it is written as emphasis (`*gesperrt*`). Since ALL
+  emphasis in the source text is Sperrdruck, the build renders `*…*` as true letter
+  spacing in PDF/EPUB — period-faithful and unambiguous.
+- **Antiqua passages → `[…]{.antiqua}`.** Foreign words and phrases set in Antiqua
+  within the Fraktur text (e.g. `[nil admirari]{.antiqua}`, `[a priori]{.antiqua}`)
+  are marked with this Pandoc span. The build renders them in *italics* — the modern
+  convention for foreign phrases, which is exactly what the Antiqua type change
+  signalled in 1926. Greek passages keep their own script and need no markup.
+  Each original distinction thus maps to its own modern device: Sperrdruck → spacing,
+  Antiqua → italics; the two never collide.
 - Umlauts and `ß` as printed.
 
 ## 3. Layout and structure
