@@ -1,42 +1,77 @@
 # Project Status
 
-**Phase:** 0–1 (survey & setup) · **Last update:** 2026-12-16
+**Phase:** 2 (proofreading) — ready to start · **Last update:** 2026-12-16 (Round 1)
 
-## Scan inventory (Phase 0, technical part — done)
+## Scan inventory & pagination (Phase 0/1 — done)
 
 - Source: `scan/hartmann-ethik-1926-google-scan.pdf`
 - SHA-256 `b94c7ce62c45ea2eb80eed963c6d52c4d98c5023e5f59177610f0d97f68f7b80`, 24 718 546 bytes
-- 764 PDF pages, 387.6 × 614.88 pt, PDF 1.4, Google Books PDF Converter
-- Expected composition: covers/Google front matter + front matter (roman pagination,
-  incl. preface V–VII and contents IX–XVI) + body ≈ 746 printed pages.
-  764 PDF pages are consistent with this. **Page-by-page pagination check: pending
-  (Round 1).**
-- **The PDF carries an embedded Google OCR text layer of good quality** (spot check:
-  preface transcribed largely correctly, typical Fraktur errors like `rüdte`→`rückte`
-  present). Plan: extract this layer as the raw `ocr/` baseline instead of running our
-  own OCR; cross-check suspicious tokens with Tesseract (Fraktur model) later if needed.
+- 764 PDF pages; embedded Google OCR layer of good quality, extracted unmodified to
+  `ocr/0001.txt … ocr/0764.txt` (raw layer, never edited).
+- **Pagination map (verified):** printed page N = PDF page N + 18.
+  Front matter PDF 1–18 (printed III–XX: title, preface V–VII, contents IX–XX;
+  half-title I/II not in scan). Body printed 1–746 = PDF 19–764.
+- **Completeness: confirmed.** 384 pages verified via OCR running heads (offset
+  uniform, printed range 1–746 fully covered); anchors checked visually against the
+  scan: printed 1 (PDF 19, chapter opening with signature mark), printed 681
+  (PDF 699), printed 746 (PDF 764, end rule). The one suspicious header gap
+  (681–683) was an OCR running-head miss, not missing pages. No gaps, no duplicates.
+- Tooling: `build/page_map.py` (pagination heuristic & continuity check).
 
 ## Phases
 
-- [x] Phase 0a — repository, source scan, checksum
-- [x] Phase 0b — technical scan inventory (see above)
-- [ ] **Round 1:** sampled visual pagination check (every ~50th page), guidelines
-      approval by maintainer, OCR layer extraction into `ocr/`, block table generation
-- [ ] Phase 2 — proofreading, blocks 01–NN (linear, front to back)
-- [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB; name index (added value, mid-project
-      partial build first)
+- [x] Phase 0 — repository, source scan, checksum, technical inventory
+- [x] Round 1 — pagination map & completeness check, OCR layer extraction,
+      guidelines approved by maintainer, block issues #1–#31 created
+- [ ] Phase 2 — proofreading, blocks 00–30 (linear, front to back)
+- [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB; name index (partial build at
+      mid-project)
 - [ ] Phase 4 — QA pass, external review, colophon, release v1.0
 
 ## Block table
 
-Generated in Round 1 after the pagination map exists. Planned block size: ~25 printed
-pages; one issue per block.
+One issue per block; claim a block by assigning yourself to its issue.
+Status: `open` → `in progress` → `proofread` → `merged`.
 
-| Block | Pages (printed) | PDF pages | Status | Assignee |
-| --- | --- | --- | --- | --- |
-| — | — | — | — | — |
+| Block | Printed pp. | PDF pp. | Issue | Status | Assignee |
+| --- | --- | --- | --- | --- | --- |
+| 00 | III–XX (front matter) | 1–18 | #1 | open | — |
+| 01 | 1–25 | 19–43 | #2 | open | — |
+| 02 | 26–50 | 44–68 | #3 | open | — |
+| 03 | 51–75 | 69–93 | #4 | open | — |
+| 04 | 76–100 | 94–118 | #5 | open | — |
+| 05 | 101–125 | 119–143 | #6 | open | — |
+| 06 | 126–150 | 144–168 | #7 | open | — |
+| 07 | 151–175 | 169–193 | #8 | open | — |
+| 08 | 176–200 | 194–218 | #9 | open | — |
+| 09 | 201–225 | 219–243 | #10 | open | — |
+| 10 | 226–250 | 244–268 | #11 | open | — |
+| 11 | 251–275 | 269–293 | #12 | open | — |
+| 12 | 276–300 | 294–318 | #13 | open | — |
+| 13 | 301–325 | 319–343 | #14 | open | — |
+| 14 | 326–350 | 344–368 | #15 | open | — |
+| 15 | 351–375 | 369–393 | #16 | open | — |
+| 16 | 376–400 | 394–418 | #17 | open | — |
+| 17 | 401–425 | 419–443 | #18 | open | — |
+| 18 | 426–450 | 444–468 | #19 | open | — |
+| 19 | 451–475 | 469–493 | #20 | open | — |
+| 20 | 476–500 | 494–518 | #21 | open | — |
+| 21 | 501–525 | 519–543 | #22 | open | — |
+| 22 | 526–550 | 544–568 | #23 | open | — |
+| 23 | 551–575 | 569–593 | #24 | open | — |
+| 24 | 576–600 | 594–618 | #25 | open | — |
+| 25 | 601–625 | 619–643 | #26 | open | — |
+| 26 | 626–650 | 644–668 | #27 | open | — |
+| 27 | 651–675 | 669–693 | #28 | open | — |
+| 28 | 676–700 | 694–718 | #29 | open | — |
+| 29 | 701–725 | 719–743 | #30 | open | — |
+| 30 | 726–746 | 744–764 | #31 | open | — |
 
 ## Velocity
 
-Measured from Round 3 onward: pages per round, rounds per week, forecast. Until then:
-estimates only (~30 blocks total).
+Measured from Round 3 onward: pages per round, share of weekly budget per round,
+forecast. Round log:
+
+| Round | Date | Work done |
+| --- | --- | --- |
+| 1 | 2026-12-16 | Pagination map + completeness check, OCR extraction (764 files), guidelines approved, 31 block issues, this table |
