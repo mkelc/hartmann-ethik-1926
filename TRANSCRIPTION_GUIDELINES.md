@@ -1,19 +1,25 @@
 # Transcription Guidelines
 
-**Status: DRAFT — pending approval by the maintainer. Rules may change until the first
-text block is merged; after that, changes require a documented decision (issue + commit).**
+**Status: APPROVED by the maintainer, 2026-12-16. Changes from here on require a
+documented decision (issue + commit).**
 
 These rules bind every contributor, human or AI. When in doubt: the scan decides, and
 doubt itself goes into an issue rather than into silent judgment calls.
 
 ## 1. Character of the edition
 
-- **Diplomatic reading edition.** We reproduce the first edition (1926) as printed —
-  not a critical edition, not a modernization.
-- **Original orthography is preserved.** 1926 spelling stays (`daß`, `Thema`, historic
-  forms). No silent modernization, ever.
-- **Printing errors of the original are kept** and marked with `[sic]` immediately after
-  the affected word. Nothing is silently corrected.
+- **Lightly normalized reading edition.** We reproduce the wording and pagination of the
+  first edition (1926) faithfully — not a critical edition, but also not a facsimile in
+  letters.
+- **Orthography: preserve by default, adapt with care.** The 1926 spelling (pre-1996
+  standard German: `daß`, `muß`, `bewußt`) is kept as the baseline — it is uniform and
+  familiar from older books. Where a spelling deviates so strongly from today's usage
+  that it trips the reader (isolated archaisms, obsolete variants), it is cautiously
+  adapted — and **every adaptation is logged in [`CORRECTIONS.md`](CORRECTIONS.md)**.
+  Wording, word order and morphology are never touched.
+- **Printing errors of the original are corrected** — and **every correction is logged
+  in [`CORRECTIONS.md`](CORRECTIONS.md)** (page, printed reading, corrected reading).
+  The enemy is not correction but *silent* correction: nothing changes without a trace.
 - **The scan is authoritative.** Every dispute about wording is settled by looking at
   `scan/hartmann-ethik-1926-google-scan.pdf`, never by memory or by later editions.
 
@@ -44,9 +50,20 @@ doubt itself goes into an issue rather than into silent judgment calls.
 
 ## 4. Editorial interventions
 
-- Allowed: `[sic]` (see above) and, very sparingly, editorial notes in the form
-  `{ed.: …}` — e.g. for illegible spots: `{ed.: unreadable in scan}`.
-- Not allowed: silent completion, silent normalization, silent reordering — of anything.
+Three interventions are allowed, nothing else:
+
+1. **Correction of obvious misprints** — logged in `CORRECTIONS.md`.
+2. **Cautious orthographic adaptation** of strongly antiquated spellings (see section 1)
+   — logged in `CORRECTIONS.md`.
+3. **Editorial notes**, very sparingly, in the form `{ed.: …}` — e.g. for illegible
+   spots: `{ed.: unreadable in scan}`.
+
+`CORRECTIONS.md` ledger format: one row per intervention —
+`| p. 123 | printed reading | edition reading | misprint ∣ orthography |`.
+If it is unclear whether something is a misprint or Hartmann's intention: do **not**
+correct; open an issue instead.
+
+Not allowed: silent changes of any kind — completion, normalization, reordering.
 
 ## 5. Known OCR error profile (extend as found)
 

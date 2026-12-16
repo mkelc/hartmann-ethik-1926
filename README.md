@@ -41,9 +41,11 @@ openly acknowledged, commit by commit:
    Automated consistency checks run over every contribution.
 4. **Build:** PDF and EPUB are generated from `text/` by the scripts in `build/`.
 
-What this is: a diplomatic reading edition — original 1926 orthography and pagination
-preserved, printing errors kept and marked. What this is not: a critical edition. A
-residual error rate is expected and honestly documented; **the scan remains authoritative**
+What this is: a lightly normalized reading edition — wording and pagination of the 1926
+printing preserved; obvious misprints corrected and strongly antiquated spellings
+cautiously adapted, with **every such intervention logged in
+[`CORRECTIONS.md`](CORRECTIONS.md)**. What this is not: a critical edition. A residual
+error rate is expected and honestly documented; **the scan remains authoritative**
 wherever wording matters. Every change is traceable in the git history.
 
 ## Source
