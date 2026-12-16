@@ -1,0 +1,15 @@
+# Build outputs
+dist/
+*.epub
+build/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
