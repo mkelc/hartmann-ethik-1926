@@ -72,11 +72,14 @@ errors to watch for during proofreading:
 
 | Pattern | Example | Correct |
 | --- | --- | --- |
-| `ck` read as `d` | `rüdte` | `rückte` |
-| `ſ`/`f` confusion | `fich` | `sich` |
-| Sperrdruck emphasis lost entirely | — | restore from scan as `*…*` |
+| `tz` read as `z`/`s`/`k`/`ß` | `gesest`, `Saz`, `lekte`, `Säße` | `gesetzt`, `Satz`, `letzte`, `Sätze` |
+| `ck` read as `d`/`đ`/`ct` | `erweden`, `aufdeđen`, `ausstrect` | `erwecken`, `aufdecken`, `ausstreckt` |
+| `ſ`/`f` confusion | `fich`, `Ausgabe` | `sich`, `Aufgabe` |
+| `A`/`Al` read as `M`/`Æ` | `Mernächsten`, `Aten`, `Ms ob` | `Allernächsten`, `Alten`, `Als ob` |
+| Sperrdruck emphasis lost entirely | `Schöp-serische` | restore from scan as `*…*` (page images at 200 dpi minimum — 120 dpi does not resolve letter spacing) |
 | Library stamps/handwriting read as text | `346503 JUL 17 1929` | delete |
 | Line-order glitches around dashes | — | restore sentence order from scan |
+| Words run together in gesperrt passages | `Worandennleben` | `Woran denn leben` |
 
 ## 6. File layout
 

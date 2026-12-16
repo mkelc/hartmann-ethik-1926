@@ -36,7 +36,7 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | Block | Printed pp. | PDF pp. | Issue | Status | Assignee |
 | --- | --- | --- | --- | --- | --- |
 | 00 | III–XX (front matter) | 1–18 | #1 | open | — |
-| 01 | 1–25 | 19–43 | #2 | open | — |
+| 01 | 1–25 | 19–43 | #2 | proofread | Claude |
 | 02 | 26–50 | 44–68 | #3 | open | — |
 | 03 | 51–75 | 69–93 | #4 | open | — |
 | 04 | 76–100 | 94–118 | #5 | open | — |
@@ -75,3 +75,4 @@ forecast. Round log:
 | Round | Date | Work done |
 | --- | --- | --- |
 | 1 | 2026-12-16 | Pagination map + completeness check, OCR extraction (764 files), guidelines approved, 31 block issues, this table |
+| 2 | 2026-12-16 | Block 01 proofread (pp. 1–25, 25 pages): `text/010-einleitung.md` (complete Einleitung) + `text/100-teil1-abschnitt1.md` (ch. 1, ch. 2 a–d partial). Zero print errors found — corrections ledger still empty. Proofreading at 200 dpi (120 dpi insufficient for Sperrdruck). ~30 OCR errors/page-block corrected, dominant patterns: tz→z/s/k (`gesest`, `Saz`), ck→d/đ (`erweden`, `aufdeđen`), lost Sperrdruck, A→M/Æ (`Mernächsten`, `Aten`) |
