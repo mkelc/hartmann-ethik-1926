@@ -89,6 +89,7 @@ errors to watch for during proofreading:
 | `tz` read as `h`/`g`/`b`/`ß`, often yielding a *valid* word | `ersehen`, `einsehen`, `ansehen`, `Gegensäge`, `plöglich`, `Gesebeserkenntnis`, `Schäße` | `ersetzen`, `einsetzen`, `ansetzen`, `Gegensätze`, `plötzlich`, `Gesetzeserkenntnis`, `Schätze` |
 | `ſ`/`f` confusion yielding a *valid* word (check the sense, then the crossbar) | `ausgehen`, `Aussehen`, `reist`, `herauslangen`, `ausgelesen` | `aufgehen`, `Aufsehen`, `reift`, `herauflangen`, `aufgelesen` |
 | `ck` read as `ď`/`c`/`ct`, `k` as `f` | `zurüď`, `Ausdruď`, `erwect`, `Zwede`, `Wellenfreisen` | `zurück`, `Ausdruck`, `erweckt`, `Zwecke`, `Wellenkreisen` |
+| `k` read as `l`, yielding a *valid* word | `Altprobleme` | `Aktprobleme` |
 | Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q` | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann` |
 | Inter-word spaces lost in tightly set lines (not only in Sperrdruck) | `dermenschlichen`, `Wohat`, `imWertgefühl unsererZeit` | `der menschlichen`, `Wo hat`, `im Wertgefühl unserer Zeit` |
 | Running heads, page numbers and signature marks read as body text | `3. Kap. Der berechtigte Sinn des Normativen. 29`, `Hartmann, Ethik. 3`, `3*` | delete (page number goes into the `{p. N}` marker) |
