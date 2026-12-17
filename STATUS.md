@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 2 (proofreading) — in progress, 3 of 31 blocks proofread (pp. 1–75) plus the preface of Block 00 · **Last update:** 2026-12-17 (Round 5)
+**Phase:** 2 (proofreading) — in progress, 3 of 31 blocks proofread (pp. 1–75) plus the preface of Block 00 and ch. 36 (pp. 309–328, read out of order) · **Last update:** 2026-12-17 (Round 6)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -48,8 +48,8 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | 10 | 226–250 | 244–268 | #11 | open | — |
 | 11 | 251–275 | 269–293 | #12 | open | — |
 | 12 | 276–300 | 294–318 | #13 | open | — |
-| 13 | 301–325 | 319–343 | #14 | open | — |
-| 14 | 326–350 | 344–368 | #15 | open | — |
+| 13 | 301–325 | 319–343 | #14 | in progress — pp. 309 (lower half)–325 proofread out of order (ch. 36); pp. 301–309 (upper half) open | Claude |
+| 14 | 326–350 | 344–368 | #15 | in progress — pp. 326–328 (upper half) proofread out of order (ch. 36); pp. 328 (ch. 37)–350 open | Claude |
 | 15 | 351–375 | 369–393 | #16 | open | — |
 | 16 | 376–400 | 394–418 | #17 | open | — |
 | 17 | 401–425 | 419–443 | #18 | open | — |
@@ -82,6 +82,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 3 | 02 | 25 | ≈6 combined with round 4 (63 % → 69 %) | fresh chat; measurement also includes concurrent admin commits from the old chat |
 | 4 | 00 (preface only) | 3 | see round 3 | fresh-chat per-block cost therefore ≲5, est. ≈4 for a clean 25-page round |
 | 5 | 03 | 25 | to be read off the usage screen by the maintainer | fresh context after an overnight pause in the same chat |
+| 6 | 13/14 (ch. 36 only) | 19 (20 pages touched, first and last only half) | to be read off the usage screen by the maintainer | same chat as round 5, after a context compaction; pages 309–311 had to be viewed twice |
 
 Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
@@ -96,3 +97,4 @@ Round log:
 | 3 | 2026-12-16 | Block 02 proofread (pp. 26–50, 25 pages): end of I. Abschnitt (ch. 2 d rest, ch. 3) appended to `text/100-teil1-abschnitt1.md`; new `text/110-teil1-abschnitt2.md` with II. Abschnitt ch. 4, 5 and ch. 6 a–d (partial; last sentence continues on p. 51). Pages rendered at 300 dpi, read in half-page crops, doubtful spots re-read at 2× zoom; word-level diff against `ocr/` reviewed (≈130 OCR corrections, all accounted for). **First 4 misprints of the 1926 printing** logged in `CORRECTIONS.md` (pp. 26, 31, 32, 36). 10 new systematic OCR patterns added to guidelines section 5. Open readings in issue #32. Block 01's closing fragment (p. 25) joined with its continuation on p. 26; footnote `p25n1` now follows the completed paragraph |
 | 4 | 2026-12-16 | Block 00, preface only, on the maintainer's request (pp. V–VII, 3 pages): new `text/002-vorwort.md`. No misprint corrected; one doubtful reading left as printed and raised as issue #33 (`materiellen Wertethik`, p. VII). One new OCR pattern for guidelines section 5 (`k` read as `l`: `Altprobleme` for `Aktprobleme`). Title page and table of contents remain open; issue #1 stays open |
 | 5 | 2026-12-17 | Block 03 proofread (pp. 51–75, 25 pages): rest of ch. 6 (d end, e–g) and ch. 7 appended to `text/110-teil1-abschnitt2.md` (II. Abschnitt now complete); new `text/120-teil1-abschnitt3.md` with III. Abschnitt ch. 8 and ch. 9 a–b (partial; last sentence continues on p. 76). Same method as Round 3 (300 dpi, half-page crops, 2× zoom on doubtful spots, word-level diff against `ocr/`: 156 differences, all accounted for). One misprint logged (p. 53 `wiederstreiten`); five doubtful readings left as printed in issue #34. The Sperrdruck opened on p. 50 (`bereits`) does continue on p. 51 (`mitbringen`). Three OCR patterns added to guidelines section 5. Maintainer reported having read all files produced so far without finding errors |
+| 6 | 2026-12-17 | Chapter 36 proofread **out of block order** at the maintainer's request (Zweiter Teil, III. Abschnitt, „Die dem Subjekt anhaftenden Wertfundamente“, pp. 309 lower half – 328 upper half, PDF 327–346): new `text/220-teil2-abschnitt3.md`, which for now contains this chapter only (section heading, ch. 35 and ch. 37 ff. follow with Blocks 13/14, which are marked "in progress"; issues #14/#15 stay open). Same method as Rounds 3/5 (300 dpi, half-page crops, 2× zoom on doubtful spots, word-level diff against `ocr/`: 104 differences, all accounted for). Three misprints logged (p. 313 `Anschseienden`, p. 314 heading letter `o)`, p. 321 `st`); doubtful readings left as printed in issue #35. No new systematic OCR patterns — the known ones (tz, ck, lost spaces, pencil marks read as letters, torn dash phrases) cover everything found |
