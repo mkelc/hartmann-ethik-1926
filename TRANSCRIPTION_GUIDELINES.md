@@ -90,6 +90,9 @@ errors to watch for during proofreading:
 | `ſ`/`f` confusion yielding a *valid* word (check the sense, then the crossbar) | `ausgehen`, `Aussehen`, `reist`, `herauslangen`, `ausgelesen` | `aufgehen`, `Aufsehen`, `reift`, `herauflangen`, `aufgelesen` |
 | `ck` read as `ď`/`c`/`ct`, `k` as `f` | `zurüď`, `Ausdruď`, `erwect`, `Zwede`, `Wellenfreisen` | `zurück`, `Ausdruck`, `erweckt`, `Zwecke`, `Wellenkreisen` |
 | `k` read as `l`, yielding a *valid* word | `Altprobleme` | `Aktprobleme` |
+| `tz` read as `ß`/`v`/`nt`/`g` (further forms; `g` and `h` again yield *valid* words) | `nüßen`, `schäßen`, `Durchsevens`, `Gesent`, `Verlegung`, `sehen`, `übersehen` | `nützen`, `schätzen`, `Durchsetzens`, `Gesetzt`, `Verletzung`, `setzen`, `übersetzen` |
+| `I` read as `F`; Latin letters replaced by look-alike Cyrillic | `Fhre`, `Frrwege`, `Кар.` | `Ihre`, `Irrwege`, `Kap.` |
+| Pencil marks and specks of the library copy read as characters | `✓ aktuell`, `Phänomene \| und`, `séelischen`, `lUrsprünge` | delete; check the word on the image |
 | Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q` | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann` |
 | Inter-word spaces lost in tightly set lines (not only in Sperrdruck) | `dermenschlichen`, `Wohat`, `imWertgefühl unsererZeit` | `der menschlichen`, `Wo hat`, `im Wertgefühl unserer Zeit` |
 | Running heads, page numbers and signature marks read as body text | `3. Kap. Der berechtigte Sinn des Normativen. 29`, `Hartmann, Ethik. 3`, `3*` | delete (page number goes into the `{p. N}` marker) |

@@ -12,3 +12,4 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 31 | `zum Bewußtsein,   Wäre` (comma-like damaged sort before a capitalised new sentence) | `zum Bewußtsein. Wäre` | misprint |
 | p. 32 | `beizumessen nnd hinterher` | `beizumessen und hinterher` | misprint |
 | p. 36 | heading letter `o) Weitere Dimensionen der Mannigfaltigkeit.` (wrong or broken sort; sequence a, b, c, d) | `c) Weitere Dimensionen der Mannigfaltigkeit.` | misprint |
+| p. 53 | `dem sittlichen Bewußtsein auch wiederstreiten` | `… auch widerstreiten` | misprint |

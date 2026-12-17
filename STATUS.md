@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 2 (proofreading) — in progress, 2 of 31 blocks proofread (pp. 1–50) plus the preface of Block 00 · **Last update:** 2026-12-16 (Round 4)
+**Phase:** 2 (proofreading) — in progress, 3 of 31 blocks proofread (pp. 1–75) plus the preface of Block 00 · **Last update:** 2026-12-17 (Round 5)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -38,7 +38,7 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | 00 | III–XX (front matter) | 1–18 | #1 | in progress — preface V–VII proofread; title (III/IV) and contents (IX–XX) open | Claude |
 | 01 | 1–25 | 19–43 | #2 | proofread | Claude |
 | 02 | 26–50 | 44–68 | #3 | proofread | Claude |
-| 03 | 51–75 | 69–93 | #4 | open | — |
+| 03 | 51–75 | 69–93 | #4 | proofread | Claude |
 | 04 | 76–100 | 94–118 | #5 | open | — |
 | 05 | 101–125 | 119–143 | #6 | open | — |
 | 06 | 126–150 | 144–168 | #7 | open | — |
@@ -81,9 +81,10 @@ accordingly (e.g. ÷4 for Max 20x).
 | 2 | 01 | 25 | ≈5 (58 % → 63 %) | ran inside a months-old long-context chat; carries context overhead |
 | 3 | 02 | 25 | ≈6 combined with round 4 (63 % → 69 %) | fresh chat; measurement also includes concurrent admin commits from the old chat |
 | 4 | 00 (preface only) | 3 | see round 3 | fresh-chat per-block cost therefore ≲5, est. ≈4 for a clean 25-page round |
+| 5 | 03 | 25 | to be read off the usage screen by the maintainer | fresh context after an overnight pause in the same chat |
 
-Forecast: 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
-left. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
+Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
+left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
 weeks: **10–12 weeks at 2–3 rounds/week** (the measured fresh-chat cost of ≈4–5 pp per block confirms the estimate). At 2 blocks per round ("große Runde") the round count halves.
 
 Round log:
@@ -94,3 +95,4 @@ Round log:
 | 2 | 2026-12-16 | Block 01 proofread (pp. 1–25, 25 pages): `text/010-einleitung.md` (complete Einleitung) + `text/100-teil1-abschnitt1.md` (ch. 1, ch. 2 a–d partial). Zero print errors found — corrections ledger still empty. Proofreading at 200 dpi (120 dpi insufficient for Sperrdruck). ~30 OCR errors/page-block corrected, dominant patterns: tz→z/s/k (`gesest`, `Saz`), ck→d/đ (`erweden`, `aufdeđen`), lost Sperrdruck, A→M/Æ (`Mernächsten`, `Aten`) |
 | 3 | 2026-12-16 | Block 02 proofread (pp. 26–50, 25 pages): end of I. Abschnitt (ch. 2 d rest, ch. 3) appended to `text/100-teil1-abschnitt1.md`; new `text/110-teil1-abschnitt2.md` with II. Abschnitt ch. 4, 5 and ch. 6 a–d (partial; last sentence continues on p. 51). Pages rendered at 300 dpi, read in half-page crops, doubtful spots re-read at 2× zoom; word-level diff against `ocr/` reviewed (≈130 OCR corrections, all accounted for). **First 4 misprints of the 1926 printing** logged in `CORRECTIONS.md` (pp. 26, 31, 32, 36). 10 new systematic OCR patterns added to guidelines section 5. Open readings in issue #32. Block 01's closing fragment (p. 25) joined with its continuation on p. 26; footnote `p25n1` now follows the completed paragraph |
 | 4 | 2026-12-16 | Block 00, preface only, on the maintainer's request (pp. V–VII, 3 pages): new `text/002-vorwort.md`. No misprint corrected; one doubtful reading left as printed and raised as issue #33 (`materiellen Wertethik`, p. VII). One new OCR pattern for guidelines section 5 (`k` read as `l`: `Altprobleme` for `Aktprobleme`). Title page and table of contents remain open; issue #1 stays open |
+| 5 | 2026-12-17 | Block 03 proofread (pp. 51–75, 25 pages): rest of ch. 6 (d end, e–g) and ch. 7 appended to `text/110-teil1-abschnitt2.md` (II. Abschnitt now complete); new `text/120-teil1-abschnitt3.md` with III. Abschnitt ch. 8 and ch. 9 a–b (partial; last sentence continues on p. 76). Same method as Round 3 (300 dpi, half-page crops, 2× zoom on doubtful spots, word-level diff against `ocr/`: 156 differences, all accounted for). One misprint logged (p. 53 `wiederstreiten`); five doubtful readings left as printed in issue #34. The Sperrdruck opened on p. 50 (`bereits`) does continue on p. 51 (`mitbringen`). Three OCR patterns added to guidelines section 5. Maintainer reported having read all files produced so far without finding errors |
