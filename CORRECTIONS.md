@@ -71,3 +71,4 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 291 | `Dasselbe kategoriale Verhältnis kehrt an den beiderseitigen Gegenglicdern wieder` (`c` for `e`, as p. 229) | `… Gegengliedern wieder` | misprint |
 | p. 294 | footnote 1: `Vgl. hierzu die Kritik des Personalismus, Kap. 25. o. und d.` (round sort for `c`, as p. 76; ch. 25 c and d treat the Gesamtperson) | `… Kap. 25. c. und d.` | misprint |
 | p. 299 | `je weniger ablösbar die Gegensätze vonaneinder sind` (letters transposed) | `… die Gegensätze voneinander sind` | misprint |
+| p. 305 | heading `35. Kapitel. Allgemeiner Charakter der Wertgruppc.` (final letter has no closed eye, unlike the `e` of `der` and `Wert` in the same heading; `c` for `e`, as p. 276) | `… der Wertgruppe.` | misprint |
