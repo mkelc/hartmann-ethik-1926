@@ -16,3 +16,7 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 313 | `Ein zweites Reich des Anschseienden` (letter `i` missing; the same word is printed correctly on p. 312) | `… des Ansichseienden` | misprint |
 | p. 314 | heading letter `o) Der Wert der Tätigkeit.` (wrong or broken sort; sequence a, b, c, d — same fault as p. 36) | `c) Der Wert der Tätigkeit.` | misprint |
 | p. 321 | `solange er schuldlos  st.` (letter `i` dropped, gap left) | `solange er schuldlos ist.` | misprint |
+| p. 76 | heading letter `o) Christentum und Neuplatonismus.` (round sort for `c`; sequence a, b, c, d — see issue #36 item 10) | `c) Christentum und Neuplatonismus.` | misprint |
+| p. 79 | `in der grauen Einfarbbigkeit des Nützlichen` | `… Einfarbigkeit …` | misprint |
+| p. 81 | heading letter `o) Die Wiederkehr der unterschlagenen Werte.` (as p. 76) | `c) Die Wiederkehr der unterschlagenen Werte.` | misprint |
+| p. 92 | heading letter `o) Die Kantische Alternative.` (as p. 76) | `c) Die Kantische Alternative.` | misprint |

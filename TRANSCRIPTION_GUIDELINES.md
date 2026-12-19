@@ -100,6 +100,7 @@ errors to watch for during proofreading:
 | Quotation marks: opening `„` lost or read as `,,`; closing mark detached | `ihre geltenden Wahrheiten"`, `,,Lehre "` | `„geltenden Wahrheiten“`, `„Lehre“` |
 | Footnote markers fused with the word or lost; footnote text run into the body | `zustande1)`, `wird²)` | `zustande[^p49n1]`, footnote text after the paragraph |
 | Antiqua not distinguished from Fraktur | `a priori`, `posterius`, `cf.` | `[a priori]{.antiqua}` etc. — check every Latin word on the image |
+| Superscript edition numbers fused with the title or dropped | `Metaphysik der Erkenntnis2 1925`, `Metaphysik der Erkenntnis S. 257` | `Metaphysik der Erkenntnis² 1925`, `… Erkenntnis² S. 257` — check the footnote on the image |
 
 ## 6. File layout
 
