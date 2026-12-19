@@ -100,3 +100,5 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 443 | `die Verlängerung der Richtung, die dem Ausatz nach in allem Streben schon liegt` (`u` for `n`, probably a turned letter) | `… die dem Ansatz nach …` | misprint |
 | p. 452 | `in den Konflikt zweier Solidaritäten: der simu-tanen und der geschichtlichen` (split `simu-` / `tanen` at a line end; no `l` on either side, checked at 4×) | `… der simultanen und der geschichtlichen.` | misprint |
 | p. 459 | heading letter `o) „Eine unnützliche Tugend“.` (as pp. 76, 434; closed counter, right-hand stroke 4 px; the sequence is a, b, c; the OCR reads `c)`) | `c) „Eine unnützliche Tugend“.` | misprint |
+| p. 479 | `Aber das ändert prinpiziell nichts am Charakter des Seinsollens` (in Sperrdruck; `p` and `z` exchanged, checked at 5×; the OCR reads the same) | `Aber das ändert prinzipiell nichts …` | misprint |
+| p. 489 | `der schöpferischen Kraft von Mensch zu Mesch, bleibt dabei unberührt` (no `n` in the second word, checked at 4×; the OCR reads the same) | `… von Mensch zu Mensch, …` | misprint |
