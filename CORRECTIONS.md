@@ -38,3 +38,10 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 217 | `auf Grund eines Wesenszusammenshanges mitgegeben` (intrusive `s`; inside the quotation from Scheler) | `… Wesenszusammenhanges …` | misprint |
 | p. 220 | heading letter `o) „Personen höherer Ordnung“ und Bewußtsein höherer Ordnung.` (as p. 76) | `c) „Personen höherer Ordnung“ …` | misprint |
 | p. 224 | `und diese Anologie genügt ihm` | `… Analogie …` | misprint |
+| p. 229 | `auf die als Wertobjekte sich dic Akte der Personen beziehen` (`c` for `e`, wrong or broken sort) | `… sich die Akte …` | misprint |
+| p. 235 | `in denen dic Realität anderer Werte intendiert ist` (`c` for `e`, as p. 229) | `in denen die Realität …` | misprint |
+| p. 235 | `(ctwa inhaltlich so seligiert)` (`c` for `e`, as p. 229) | `(etwa inhaltlich so seligiert)` | misprint |
+| p. 239 | `das Verhältnis von Vorbild und Nachfolge Nachfolgen heißt` (stop missing at the line end) | `… Vorbild und Nachfolge. Nachfolgen heißt …` | misprint |
+| p. 241 | `die Realisation sittlicher Wertc.` (`c` for `e`, as p. 229) | `… sittlicher Werte.` | misprint |
+| p. 246 | `ihre zweitweilige Einseitigkeit` (intrusive `w`) | `ihre zeitweilige Einseitigkeit` | misprint |
+| p. 247 | heading letter `o) Axiologisch irreduzibler Sinn des „Höheren“ und „Niederen“.` (as p. 76) | `c) Axiologisch irreduzibler Sinn …` | misprint |
