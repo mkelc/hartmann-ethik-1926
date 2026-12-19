@@ -85,7 +85,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 6 | 13/14 (ch. 36 only) | 19 (20 pages touched, first and last only half) | to be read off the usage screen by the maintainer | same chat as round 5, after a context compaction; pages 309–311 had to be viewed twice |
 | 7 | 04 | 25 | started at 50 % of the *total* weekly allowance (Fable allowance used up, run on Opus); rounds 7 + 8 together: 50 % → 51 % (≈ 1 point for 50 pages) | first round on Claude Opus 5.5; same chat, fresh context after a two-day pause; first half of a "große Runde" (rounds 7 + 8) |
 | 8 | 05 | 25 | see row 7: rounds 7 + 8 together 50 % → 51 % of the total weekly allowance | Claude Opus 5.5; second half of the "große Runde"; context compacted once mid-block |
-| 9 | 06 | 25 | first of five rounds (9–13) run back to back from 51 % of the total weekly allowance; end value to be read off by the maintainer | Claude Opus 5.5 at **max** effort (maintainer's estimate ≈ 2 points per round) |
+| 9 | 06 | 25 | first of five rounds (9–13) run back to back; rounds 9–13 together: 51 % → 58 % of the total weekly allowance (≈ 7 points for 125 pages, ≈ 1.4 points per round) | Claude Opus 5.5 at **max** effort (maintainer's estimate was ≈ 2 points per round) |
 | 10 | 07 | 25 | second of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 11 | 08 | 25 | third of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; letter spacing of doubtful short words measured in pixels (gap profile at 300 dpi) |
 | 12 | 09 | 25 | fourth of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
@@ -94,6 +94,8 @@ accordingly (e.g. ÷4 for Max 20x).
 Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
 weeks: **10–12 weeks at 2–3 rounds/week** (the measured fresh-chat cost of ≈4–5 pp per block confirms the estimate). At 2 blocks per round ("große Runde") the round count halves.
+
+Measured after Round 13 (Claude Opus 5.5, max effort): ≈ 1.4 points of the *total* weekly allowance per 25-page block, against ≈ 0.5 at medium effort (rounds 7–8); the usage display rounds to whole per cent, so both values are approximate. The 20 body blocks still open (11–30; ch. 36 in Blocks 13/14 is already done) would take ≈ 28 points at max effort.
 
 Round log (from Round 7 on, each entry names the model; commits carry a `Model:` trailer so a later QC pass can pick out each model's work — rounds 3–6 were done by Claude Fable 5.2, rounds 7 ff. by Claude Opus 5.5 until stated otherwise. Reasoning effort: rounds 7–8 ran on Opus at **medium** effort (their commits ffe4471, c7e59d9 and beeba21 carry no `Effort:` trailer); from Round 9 on Opus runs at **max** effort and every commit carries an `Effort:` trailer next to `Model:`):
 
