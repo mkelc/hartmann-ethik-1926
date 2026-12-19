@@ -80,3 +80,8 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 341 | heading letter `o) Die Äquivokationen des Guten.` (as p. 76; right-hand stroke 2 px) | `c) Die Äquivokationen des Guten.` | misprint |
 | p. 343 | `Sonst könnte der Mensch als teleologisches Wescn nicht Freiheit haben` (`c` for `e`, as p. 229) | `… Wesen nicht Freiheit haben` | misprint |
 | p. 344 | `Wesen des Guten, vorüber noch zu handeln sein wird` (Fraktur `v` for `w`; cf. `worden` on the same page) | `… worüber noch zu handeln sein wird` | misprint |
+| p. 357 | `Es gibt eben vitale Werte, die sich auf keinc Weise dem Edlen einordnen lassen` (`c` for `e`, as p. 229) | `… auf keine Weise …` | misprint |
+| p. 360 | `bedeutet der seligiercnde Gesichtspunkt des Ariston niemals den einer` (`c` for `e`, as p. 229) | `… der seligierende Gesichtspunkt …` | misprint |
+| p. 360 | `Ohne sie aber stirbt das Ethos der breiteren Schichtcn.` (`c` for `e`, as p. 229) | `… der breiteren Schichten.` | misprint |
+| p. 365 | heading `41. Kapitcl. Die Fülle.` (the fifth letter of `Kapitel` has no closed eye, unlike the `e` of `Die` and `Fülle` in the same heading; `c` for `e`, as p. 276) | `41. Kapitel. Die Fülle.` | misprint |
+| p. 368 | `als dcn durch die Konflikte des Lebens selbst` (`c` for `e`, as p. 229; the word is faintly inked, its `n` broken as well) | `als den durch …` | misprint |

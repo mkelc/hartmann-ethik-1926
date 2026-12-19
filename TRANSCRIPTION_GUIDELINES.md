@@ -81,7 +81,7 @@ errors to watch for during proofreading:
 | `tz` read as `z`/`s`/`k`/`ß` | `gesest`, `Saz`, `lekte`, `Säße` | `gesetzt`, `Satz`, `letzte`, `Sätze` |
 | `ck` read as `d`/`đ`/`ct` | `erweden`, `aufdeđen`, `ausstrect` | `erwecken`, `aufdecken`, `ausstreckt` |
 | `ſ`/`f` confusion | `fich`, `Ausgabe` | `sich`, `Aufgabe` |
-| `A`/`Al` read as `M`/`Æ`/`W`, or the `A` dropped | `Mernächsten`, `Aten`, `Ms ob`, `Wternative`, `le Frage` | `Allernächsten`, `Alten`, `Als ob`, `Alternative`, `Alle Frage` |
+| `A`/`Al` read as `M`/`Æ`/`W`, or the `A` or an `l` dropped | `Mernächsten`, `Aten`, `Ms ob`, `Wternative`, `le Frage`, `As Reinheit`, `Algemeinheit` | `Allernächsten`, `Alten`, `Als ob`, `Alternative`, `Alle Frage`, `Als Reinheit`, `Allgemeinheit` |
 | Sperrdruck emphasis lost entirely | `Schöp-serische` | restore from scan as `*…*` (page images at 200 dpi minimum — 120 dpi does not resolve letter spacing) |
 | Library stamps/handwriting read as text | `346503 JUL 17 1929` | delete |
 | Line-order glitches around dashes | — | restore sentence order from scan |
