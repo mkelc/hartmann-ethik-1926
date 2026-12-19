@@ -23,3 +23,7 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 102 | heading letter `o) Denken, Verstand und Apriorität.` (as p. 76) | `c) Denken, Verstand und Apriorität.` | misprint |
 | p. 112 | heading letter `o) Das Verhältnis von Apriorität und Absolutheit der Werte.` (as p. 76) | `c) Das Verhältnis von Apriorität und Absolutheit der Werte.` | misprint |
 | p. 112 | `diese Aprioriät für Güterwerte` (letter `t` dropped) | `… Apriorität …` | misprint |
+| p. 128 | heading letter `o) Absolutheit sittlicher Werte und Relativität der anhängenden Güterwerte.` (as p. 76) | `c) Absolutheit sittlicher Werte …` | misprint |
+| p. 137 | heading letter `o) Vom idealen Ansichsein überhaupt.` (as p. 76) | `c) Vom idealen Ansichsein überhaupt.` | misprint |
+| p. 147 | heading letter `o) Werte als Prinzipien der ethisch aktualen Sphäre.` (as p. 76) | `c) Werte als Prinzipien der ethisch aktualen Sphäre.` | misprint |
+| p. 149 | `Sie können auch das Nichseiende ins Sein umsetzen.` (letter `t` dropped) | `… das Nichtseiende …` | misprint |
