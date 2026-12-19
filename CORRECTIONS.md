@@ -52,3 +52,22 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 270 | heading letter `o) Das Dimensionssystem der Wertgegensätze als idealer „Wertraum“.` (as p. 76) | `c) Das Dimensionssystem …` | misprint |
 | p. 273 | `des Realen (auch das realen menschlichen Verhaltens)` (article; as p. 198) | `(auch des realen …)` | misprint |
 | p. 275 | heading letter `o) Formulierungen und Abwandlungen dieser Antinomie.` (as p. 76) | `c) Formulierungen und Abwandlungen …` | misprint |
+| p. 276 | heading `33. Kapitel. Relationale Wertgegensätzc.` (final letter has no closed eye, unlike the three `e` of the same word; `c` for `e`, as p. 229) | `… Wertgegensätze.` | misprint |
+| p. 276 | `an den allgemeinsten Wertelementen. ‚Aber ganz verschwinden` (stray comma-like printed mark before a new sentence) | `… Wertelementen. Aber …` | misprint |
+| p. 277 | `dessen Akten (freilich anderen Akten) sie zukommen.. Das personale Subjekt` (double full stop) | `… sie zukommen. Das …` | misprint |
+| p. 280 | heading letter `o) Höhe und Breite des Typus.` (as p. 76) | `c) Höhe und Breite des Typus.` | misprint |
+| p. 282 | `was auf dem Gebiet der Erkenntnis … der Wert des. Problems ist` (stray full stop) | `… der Wert des Problems ist` | misprint |
+| p. 283 | `In diescm Sinne ist jede Lebenssituation` (`c` for `e`, as p. 229) | `In diesem Sinne …` | misprint |
+| p. 284 | `Es ist inhaltlich diesclbe Wertregion` (`c` for `e`, as p. 229) | `… dieselbe Wertregion` | misprint |
+| p. 284 | `Aber dic Vermeidung der Wertverletzung` (`c` for `e`, as p. 229) | `Aber die Vermeidung …` | misprint |
+| p. 284 | `Der gediegenen, gewachsenen Einheit gcgenüber tritt eine andere` (`c` for `e`, as p. 229) | `… Einheit gegenüber …` | misprint |
+| p. 288 | `hat der Wert der Individualität noch sein besondercs, unerschöpflich reichhaltiges Feld` (`c` for `e`, as p. 229) | `… sein besonderes, …` | misprint |
+| p. 288 | `die ganzc sich zwischen ihnen spannende Wertdimension` (in Sperrdruck; `c` for `e`, as p. 229) | `die ganze sich …` | misprint |
+| p. 289 | `auf sehr verschiedener Stufenhöhe zwischen ihnen stehcn können` (`c` for `e`, as p. 229) | `… ihnen stehen können` | misprint |
+| p. 289 | `vom großen, geschichtlich schöpferischen Gemeinschaftsbewußtscin bis` (`c` for `e`, as p. 229) | `… Gemeinschaftsbewußtsein bis` | misprint |
+| p. 290 | `im Typus nicht individuell, das Individuellc nicht allgemein` (`c` for `e`, as p. 229) | `… das Individuelle nicht allgemein` | misprint |
+| p. 290 | heading letter `e) Kategoriales Verhältnis von Allheit und Allgemeinheit, Individualität und Individuum.` (sequence a, b, c, d; the table of contents has `c)`) | `c) Kategoriales Verhältnis …` | misprint |
+| p. 291 | `in dieses ist Besonderheit und Individualität der Fälle mit einbezogen, Die Totalität braucht` (comma before a capitalised new sentence; cf. p. 31) | `… mit einbezogen. Die Totalität …` | misprint |
+| p. 291 | `Dasselbe kategoriale Verhältnis kehrt an den beiderseitigen Gegenglicdern wieder` (`c` for `e`, as p. 229) | `… Gegengliedern wieder` | misprint |
+| p. 294 | footnote 1: `Vgl. hierzu die Kritik des Personalismus, Kap. 25. o. und d.` (round sort for `c`, as p. 76; ch. 25 c and d treat the Gesamtperson) | `… Kap. 25. c. und d.` | misprint |
+| p. 299 | `je weniger ablösbar die Gegensätze vonaneinder sind` (letters transposed) | `… die Gegensätze voneinander sind` | misprint |

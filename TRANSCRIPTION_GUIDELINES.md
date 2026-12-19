@@ -94,6 +94,7 @@ errors to watch for during proofreading:
 | `I` read as `F`; Latin letters replaced by look-alike Cyrillic; Greek letters replaced by look-alike Latin `o`, `v`, `a`, `s` | `Fhre`, `Frrwege`, `Кар.`, `voῦs`, `εὔλoγoν` | `Ihre`, `Irrwege`, `Kap.`, `νοῦς`, `εὔλογον` |
 | Pencil marks and specks of the library copy read as characters | `✓ aktuell`, `Phänomene \| und`, `séelischen`, `lUrsprünge` | delete; check the word on the image |
 | Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q`; rarer: `K`→`H`, `T`→`L` (also in headings), `Z`→digit `3`, `O`→`D` (so far only in `a. a. O.`, regularly in footnotes) | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann`, `Hausalnexus`, `Leleologische`, `3wede`, `a. a. D.` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann`, `Kausalnexus`, `Teleologische`, `Zwecke`, `a. a. O.` |
+| Lowercase `v` read as `b` | `bor`, `unbertauschbar` | `vor`, `unvertauschbar` |
 | Inter-word spaces lost in tightly set lines (not only in Sperrdruck) | `dermenschlichen`, `Wohat`, `imWertgefühl unsererZeit` | `der menschlichen`, `Wo hat`, `im Wertgefühl unserer Zeit` |
 | Running heads, page numbers and signature marks read as body text | `3. Kap. Der berechtigte Sinn des Normativen. 29`, `Hartmann, Ethik. 3`, `3*` | delete (page number goes into the `{p. N}` marker) |
 | Dashes read as `-`, dropped, or the phrase between a dash pair torn out onto separate lines | `das Bewußtsein des und damit … Gebotes -`, `kontemplativ, so ist` | restore `—` and word order from scan |
