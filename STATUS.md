@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 2 (proofreading) — in progress, 10 of 31 blocks proofread (pp. 1–250) plus the preface of Block 00 and ch. 36 (pp. 309–328, read out of order) · **Last update:** 2026-12-19 (Round 13)
+**Phase:** 2 (proofreading) — in progress, 11 of 31 blocks proofread (pp. 1–275) plus the preface of Block 00 and ch. 36 (pp. 309–328, read out of order) · **Last update:** 2026-12-19 (Round 14)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -46,7 +46,7 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | 08 | 176–200 | 194–218 | #9 | proofread | Claude |
 | 09 | 201–225 | 219–243 | #10 | proofread | Claude |
 | 10 | 226–250 | 244–268 | #11 | proofread | Claude |
-| 11 | 251–275 | 269–293 | #12 | open | — |
+| 11 | 251–275 | 269–293 | #12 | proofread | Claude |
 | 12 | 276–300 | 294–318 | #13 | open | — |
 | 13 | 301–325 | 319–343 | #14 | in progress — pp. 309 (lower half)–325 proofread out of order (ch. 36); pp. 301–309 (upper half) open | Claude |
 | 14 | 326–350 | 344–368 | #15 | in progress — pp. 326–328 (upper half) proofread out of order (ch. 36); pp. 328 (ch. 37)–350 open | Claude |
@@ -90,6 +90,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 11 | 08 | 25 | third of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; letter spacing of doubtful short words measured in pixels (gap profile at 300 dpi) |
 | 12 | 09 | 25 | fourth of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 13 | 10 | 25 | fifth of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
+| 14 | 11 | 25 | first of ten rounds (14–23) run back to back from 58 % of the total weekly allowance; end value to be read off by the maintainer | Claude Opus 5.5 at **max** effort |
 
 Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
@@ -114,3 +115,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 11 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 08 proofread (pp. 176–200, 25 pages): ch. 20 c (end)–f and ch. 21 a–e appended to `text/150-teil1-abschnitt6.md` (VI. Abschnitt now complete); new `text/160-teil1-abschnitt7.md` with the VII. Abschnitt heading, ch. 22 a–c and ch. 23 a–d (partial; last sentence continues on p. 201). Same method as Round 9, plus a pixel measurement of letter gaps wherever the spacing of a short word was doubtful (word-level diff against `ocr/`: 194 differences, all accounted for). Three misprints logged (heading letter `o)` → `c)` on pp. 184 and 197; p. 198 `des Überschießen` → `das`); doubtful readings in issue #40. Guidelines section 5: `Z` read as digit `3` (`3wede`) and `Al` read as `W` or with `A` dropped (`Wternative`, `le Frage`) added |
 | 12 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 09 proofread (pp. 201–225, 25 pages): ch. 23 d (end)–f, ch. 24 a–e and ch. 25 a–e (partial; last sentence continues on p. 226) appended to `text/160-teil1-abschnitt7.md`. Same method as Round 11 (pixel measurement of letter gaps for doubtful short words; left ink edge measured where the OCR suggests a paragraph break; word-level diff against `ocr/`: 156 differences, all accounted for). Six misprints logged (heading letter `o)` → `c)` on pp. 208 and 220; p. 214 `Gewißtheit`, p. 215 `hrerseits`, p. 217 `Wesenszusammenshanges`, p. 224 `Anologie`); doubtful readings in issue #41, among them p. 214 `Subjektität`, left as printed. Guidelines section 5: `tz` read as `y` (`Vorausseyung`) and Greek letters replaced by look-alike Latin letters (`voῦs`, `εὔλoγoν`) added |
 | 13 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 10 proofread (pp. 226–250, 25 pages): p. 226, the end of ch. 25, of the VII. Abschnitt and of the Erster Teil, appended to `text/160-teil1-abschnitt7.md`; new `text/200-teil2-abschnitt1.md` with the Zweiter Teil heading (as H1 before `{p. 227}`), the I. Abschnitt heading, ch. 26 a–d, ch. 27 a–e and ch. 28 a–d (partial; the page ends with a paragraph, section d continues on p. 251). Same method as Round 12 (pixel measurement of letter gaps for doubtful short words; left ink edge measured where the OCR suggests a paragraph break; word-level diff against `ocr/`: 154 differences, all accounted for). Seven misprints logged (`c` for `e` on pp. 229, 235 (twice) and 241; p. 239 missing stop; p. 246 `zweitweilige`; heading letter `o)` → `c)` on p. 247); doubtful readings in issue #42. Guidelines section 5: capital-misread row extended by `O`→`D` (`a. a. D.` for `a. a. O.`) |
+| 14 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 11 proofread (pp. 251–275, 25 pages): ch. 28 d (end) and e, ch. 29 a–e and ch. 30 a–d appended to `text/200-teil2-abschnitt1.md` (I. Abschnitt now complete; it ends on p. 267); new `text/210-teil2-abschnitt2.md` with the II. Abschnitt heading, ch. 31 a–c and ch. 32 a–c (partial; the last word continues on p. 276). Same method as Round 13, plus a per-line page report (indent, line end, letter gaps) and a counter test for the heading letters `c`/`o` (word-level diff against `ocr/`: 165 differences, all accounted for). Seven misprints logged (heading letter `o)` → `c)` on pp. 264, 270 and 275; p. 264 `Gesamtbez?ehung`; p. 267 `Einheitsaufgabc`; p. 268 `untergordnete`; p. 273 `das realen` → `des`); doubtful readings in issue #43. No new OCR pattern |

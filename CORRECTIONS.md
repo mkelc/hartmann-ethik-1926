@@ -45,3 +45,10 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 241 | `die Realisation sittlicher Wertc.` (`c` for `e`, as p. 229) | `… sittlicher Werte.` | misprint |
 | p. 246 | `ihre zweitweilige Einseitigkeit` (intrusive `w`) | `ihre zeitweilige Einseitigkeit` | misprint |
 | p. 247 | heading letter `o) Axiologisch irreduzibler Sinn des „Höheren“ und „Niederen“.` (as p. 76) | `c) Axiologisch irreduzibler Sinn …` | misprint |
+| p. 264 | heading letter `o) Die möglichen Typen des Monismus im gegebenen Pluralismus der Werte.` (as p. 76) | `c) Die möglichen Typen des Monismus …` | misprint |
+| p. 264 | `eine Gesamtbez?ehung der ganzen Sphäre` (the `i` printed as a tall, `l`-like glyph: wrong or damaged sort) | `… Gesamtbeziehung …` | misprint |
+| p. 267 | `die Einheitsaufgabc möglicher oder geschichtlicher Teilsysteme` (`c` for `e`, as p. 229) | `die Einheitsaufgabe …` | misprint |
+| p. 268 | `Aber das spielt hier nur eine untergordnete Rolle.` | `… untergeordnete Rolle.` | misprint |
+| p. 270 | heading letter `o) Das Dimensionssystem der Wertgegensätze als idealer „Wertraum“.` (as p. 76) | `c) Das Dimensionssystem …` | misprint |
+| p. 273 | `des Realen (auch das realen menschlichen Verhaltens)` (article; as p. 198) | `(auch des realen …)` | misprint |
+| p. 275 | heading letter `o) Formulierungen und Abwandlungen dieser Antinomie.` (as p. 76) | `c) Formulierungen und Abwandlungen …` | misprint |
