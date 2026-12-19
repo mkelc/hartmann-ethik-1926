@@ -29,3 +29,6 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 149 | `Sie können auch das Nichseiende ins Sein umsetzen.` (letter `t` dropped) | `… das Nichtseiende …` | misprint |
 | p. 157 | heading letter `o) Spannweite, Aktualitätsgrad und ethische Dimension des Seinsollens.` (as p. 76) | `c) Spannweite, Aktualitätsgrad und ethische Dimension des Seinsollens.` | misprint |
 | p. 166 | `Das Aktuale Seinsollen aber haftet eben diesem Wertvollsein als solchem an` (adjective capitalized mid-sentence) | `Das aktuale Seinsollen …` | misprint |
+| p. 184 | heading letter `o) Vernichtung des Menschen und Inversion des kategorialen Grundgesetzes.` (as p. 76) | `c) Vernichtung des Menschen …` | misprint |
+| p. 197 | heading letter `o) Die Aufhebung des Gleichgewichts von Möglichkeit und Notwendigkeit im aktualen Seinsollen.` (as p. 76) | `c) Die Aufhebung des Gleichgewichts …` | misprint |
+| p. 198 | `das Zurückbleiben der Möglichkeit und des Überschießen der Notwendigkeit` (article) | `… und das Überschießen …` | misprint |
