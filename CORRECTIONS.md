@@ -95,3 +95,6 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 407 | `Gerechtes Mitgefühl, edler Ehrgeiz, gerechter Zorn (wie er mittelbar in der πραότης steckt) sind ebensosehr παθή wie das sittliche Schamgefühl` (accent on the final `η`) | `… sind ebensosehr πάθη wie …` | misprint |
 | p. 408 | `Mit dieser Einsicht ist Atistoteles den Stoikern und den meisten der Späteren weit voraus gewesen` (`t` for `r`) | `… ist Aristoteles den Stoikern …` | misprint |
 | p. 421 | `Es gibt Gtenzfälle, in denen der Gewissenskonflikt schwer genug ist` (`t` for `r`) | `Es gibt Grenzfälle, …` | misprint |
+| p. 434 | heading letter `o) Wahrung der Distanz.` (as p. 76; closed counter, right-hand stroke 4 px; the sequence is a, b, c) | `c) Wahrung der Distanz.` | misprint |
+| p. 439 | `sondern das richtig ausbalancierte, taktvolle Verhaiten zum Scherz` (a short stem with a faint dot where the ascender of `l` should be, 8×) | `… taktvolle Verhalten zum Scherz` | misprint |
+| p. 443 | `die Verlängerung der Richtung, die dem Ausatz nach in allem Streben schon liegt` (`u` for `n`, probably a turned letter) | `… die dem Ansatz nach …` | misprint |

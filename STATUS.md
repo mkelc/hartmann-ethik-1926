@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 2 (proofreading) — in progress, 17 of 31 blocks proofread (pp. 1–425) plus the preface of Block 00 · **Last update:** 2026-12-19 (Round 20)
+**Phase:** 2 (proofreading) — in progress, 18 of 31 blocks proofread (pp. 1–450) plus the preface of Block 00 · **Last update:** 2026-12-19 (Round 21)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -53,7 +53,7 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | 15 | 351–375 | 369–393 | #16 | proofread | Claude |
 | 16 | 376–400 | 394–418 | #17 | proofread | Claude |
 | 17 | 401–425 | 419–443 | #18 | proofread | Claude |
-| 18 | 426–450 | 444–468 | #19 | open | — |
+| 18 | 426–450 | 444–468 | #19 | proofread | Claude |
 | 19 | 451–475 | 469–493 | #20 | open | — |
 | 20 | 476–500 | 494–518 | #21 | open | — |
 | 21 | 501–525 | 519–543 | #22 | open | — |
@@ -97,6 +97,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 18 | 15 | 25 | fifth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 19 | 16 | 25 | sixth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 20 | 17 | 25 | seventh of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
+| 21 | 18 | 25 | eighth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; the session's worker process restarted once mid-block (no work lost) |
 
 Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
@@ -128,3 +129,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 18 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 15 proofread (pp. 351–375, 25 pages): ch. 39 h (end), i and k, ch. 40 a–g, ch. 41 a–c and ch. 42 a–e (partial; the last sentence continues on p. 376) appended to `text/230-teil2-abschnitt4.md` (IV. Abschnitt continues). Same method as Round 15 (word-level diff against `ocr/`: 130 differences, all accounted for; two footnotes, pp. 371 and 373); glyph check for `c` printed for `e` run over the whole block. Five misprints logged (`c` for `e` on pp. 357, 360 twice and 368, and in the heading `41. Kapitcl.` on p. 365); doubtful readings in issue #47. Guidelines §5: the `A`/`Al` row now also names the dropped `l` (`As` for `Als`, `Algemeinheit`), which recurs about a dozen times in `ocr/` |
 | 19 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 16 proofread (pp. 376–400, 25 pages): ch. 42 e (end), f and g appended to `text/230-teil2-abschnitt4.md`, which closes with the IV. Abschnitt on p. 378; new `text/240-teil2-abschnitt5.md` with the V. Abschnitt heading (top of p. 379), ch. 43, ch. 44 a–e, ch. 45 a–c, ch. 46 a–b, ch. 47 a–b and ch. 48 a (partial; the quotation continues on p. 401). Same method as Round 18 (word-level diff against `ocr/`: 19 + 150 differences, all accounted for; two footnotes, pp. 376 and 388, checked on the image, since the glyph check skips footnotes); glyph check for `c` printed for `e` run over the whole block (six hits, all 3 px, read as `e`). Four misprints logged (`c` for `e` in the footnote on p. 376; heading letter `o)` for `c)` on pp. 383 and 391; a stray full stop on p. 386); doubtful readings in issue #48. Guidelines §5: the capital-misreads row now also names `Q`→`D` and `W`→`V` (`Duintessenzen`, `Vertrichtung`) |
 | 20 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 17 proofread (pp. 401–425, 25 pages): ch. 48 a (end) and b–f appended to `text/240-teil2-abschnitt5.md`, which closes with the V. Abschnitt on p. 408; new `text/250-teil2-abschnitt6.md` with the VI. Abschnitt heading (mid-page on p. 408), ch. 49 a–g, ch. 50 a–b and ch. 51 a–c (partial; the paragraph continues on p. 426). Same method as Round 19 (word-level diff against `ocr/`: 79 + 113 differences, all accounted for); glyph check for `c` printed for `e` over the whole block, this time with a footnote-sized variant for the footnotes (19 hits of 4 px or more, 14 of them on the lightly printed p. 420; all read as `e`). The first figure of the book (Fig. 1, p. 401) is given for now as an editorial note inside footnote 2; its form is left to the maintainer in issue #49. Six misprints logged (p. 401 Greek `δυσία`; p. 405 `iedermanns` and a missing full stop; p. 407 `παθή`; p. 408 `Atistoteles`; p. 421 `Gtenzfälle`); doubtful readings in issue #49. Guidelines §5: the look-alike row now also names short Fraktur words next to Greek that the OCR reads as Greek (`αυς`, `Δαβ`, `απ.`) |
+| 21 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 18 proofread (pp. 426–450, 25 pages): ch. 51 c (end), ch. 52 a–e, ch. 53 a–c and ch. 54 a–c appended to `text/250-teil2-abschnitt6.md`, which closes with the VI. Abschnitt on p. 439; new `text/260-teil2-abschnitt7.md` with the VII. Abschnitt heading (top of p. 440) and ch. 55 a–g (partial; the block ends at a paragraph end on p. 450). Same method as Round 20 (word-level diff against `ocr/`: 94 + 65 differences, all accounted for; glyph check for `c` printed for `e` over the whole block, the one footnote included). Three misprints logged (p. 434 heading letter `o)` for `c)`; p. 439 `Verhaiten`; p. 443 `Ausatz`); doubtful readings in issue #51; the question whether c-shaped `e` on lightly printed pages should be logged at all is put to the maintainer in issue #50. Guidelines §5: new row for misprints that the OCR silently normalises (`Atistoteles`, `Ausatz` read as `Aristoteles`, `Ansaz`), which the diff against `ocr/` cannot catch |
