@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 2 (proofreading) — in progress, 13 of 31 blocks proofread (pp. 1–325) plus the preface of Block 00 and pp. 326–328 (end of ch. 36, read out of order) · **Last update:** 2026-12-19 (Round 16)
+**Phase:** 2 (proofreading) — in progress, 14 of 31 blocks proofread (pp. 1–350) plus the preface of Block 00 · **Last update:** 2026-12-19 (Round 17)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -49,7 +49,7 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | 11 | 251–275 | 269–293 | #12 | proofread | Claude |
 | 12 | 276–300 | 294–318 | #13 | proofread | Claude |
 | 13 | 301–325 | 319–343 | #14 | proofread (pp. 309 lower half–325 out of order in Round 6, the rest in Round 16) | Claude |
-| 14 | 326–350 | 344–368 | #15 | in progress — pp. 326–328 (upper half) proofread out of order (ch. 36); pp. 328 (ch. 37)–350 open | Claude |
+| 14 | 326–350 | 344–368 | #15 | proofread (pp. 326–328 upper half out of order in Round 6, the rest in Round 17) | Claude |
 | 15 | 351–375 | 369–393 | #16 | open | — |
 | 16 | 376–400 | 394–418 | #17 | open | — |
 | 17 | 401–425 | 419–443 | #18 | open | — |
@@ -93,6 +93,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 14 | 11 | 25 | first of ten rounds (14–23) run back to back from 58 % of the total weekly allowance; end value to be read off by the maintainer | Claude Opus 5.5 at **max** effort |
 | 15 | 12 | 25 | second of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; context compacted once mid-block; new glyph check for `c` printed for `e` |
 | 16 | 13 (pp. 301–309 upper half only) | 8½ | third of the ten rounds 14–23; see row 14; a short round, since ch. 36 was already done | Claude Opus 5.5 at **max** effort |
+| 17 | 14 (pp. 328 lower half–350 only) | 22½ | fourth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort |
 
 Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
@@ -120,3 +121,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 14 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 11 proofread (pp. 251–275, 25 pages): ch. 28 d (end) and e, ch. 29 a–e and ch. 30 a–d appended to `text/200-teil2-abschnitt1.md` (I. Abschnitt now complete; it ends on p. 267); new `text/210-teil2-abschnitt2.md` with the II. Abschnitt heading, ch. 31 a–c and ch. 32 a–c (partial; the last word continues on p. 276). Same method as Round 13, plus a per-line page report (indent, line end, letter gaps) and a counter test for the heading letters `c`/`o` (word-level diff against `ocr/`: 165 differences, all accounted for). Seven misprints logged (heading letter `o)` → `c)` on pp. 264, 270 and 275; p. 264 `Gesamtbez?ehung`; p. 267 `Einheitsaufgabc`; p. 268 `untergordnete`; p. 273 `das realen` → `des`); doubtful readings in issue #43. No new OCR pattern |
 | 15 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 12 proofread (pp. 276–300, 25 pages): ch. 32 c (end), ch. 33 a–e and ch. 34 a–g appended to `text/210-teil2-abschnitt2.md` (II. Abschnitt continues; the block ends at a paragraph end on p. 300). Same method as Round 14, plus a connected-component check for glyphs shaped like `c` where `e` is meant (gap between stem and flag ≥ 4 px → logged; 1–3 px = faint hairline, read as `e`) (word-level diff against `ocr/`: 168 differences, all accounted for; one footnote). Nineteen misprints logged: eleven `c` for `e` (p. 276 heading, pp. 283, 284 ×3, 288 ×2, 289 ×2, 290, 291), heading letters p. 280 `o)` → `c)` and p. 290 `e)` → `c)`, footnote p. 294 `25. o.` → `c.`, stray marks pp. 276 and 282, p. 277 `zukommen..`, p. 291 comma before a new sentence, p. 299 `vonaneinder`; doubtful readings in issue #44. New OCR pattern in §5: lowercase `v` read as `b` |
 | 16 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 13 completed (pp. 301–309 upper half, 8½ pages; ch. 36 had been read in Round 6): ch. 34 g (end), h and i appended to `text/210-teil2-abschnitt2.md`, which closes with the II. Abschnitt on p. 305; III. Abschnitt heading and ch. 35 a–c put in front of ch. 36 in `text/220-teil2-abschnitt3.md` (mid-page comment instead of the out-of-order note; the `{p. 309}` marker moved into ch. 35). Same method as Round 15 (word-level diff against `ocr/`: 57 differences, all accounted for). One misprint logged (ch. 35 heading `Wertgruppc`); running head p. 309 `63. Kap.` noted in the issue only; doubtful readings in issue #45. No new OCR pattern |
+| 17 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 14 completed (pp. 328 lower half–350, 22½ pages; pp. 326–328 upper half had been read in Round 6): ch. 37 a–g appended after ch. 36 to `text/220-teil2-abschnitt3.md`, which closes with the III. Abschnitt on p. 336; new `text/230-teil2-abschnitt4.md` with the IV. Abschnitt heading, ch. 38 a–b and ch. 39 a–h (partial; the last sentence continues on p. 351). Same method as Round 15 (word-level diff against `ocr/`: 44 + 89 differences, all accounted for); the glyph check for `c` printed for `e` was also run over ch. 36 (pp. 309–328), without findings. Eight misprints logged (heading letter `o)` → `c)` on pp. 330 and 341; `c` for `e` on pp. 334, 335, 340, 343; p. 339 `pseziellen`; p. 344 `vorüber`); doubtful readings in issue #46. No new OCR pattern |

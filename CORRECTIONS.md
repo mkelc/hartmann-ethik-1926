@@ -72,3 +72,11 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 294 | footnote 1: `Vgl. hierzu die Kritik des Personalismus, Kap. 25. o. und d.` (round sort for `c`, as p. 76; ch. 25 c and d treat the Gesamtperson) | `… Kap. 25. c. und d.` | misprint |
 | p. 299 | `je weniger ablösbar die Gegensätze vonaneinder sind` (letters transposed) | `… die Gegensätze voneinander sind` | misprint |
 | p. 305 | heading `35. Kapitel. Allgemeiner Charakter der Wertgruppc.` (final letter has no closed eye, unlike the `e` of `der` and `Wert` in the same heading; `c` for `e`, as p. 276) | `… der Wertgruppe.` | misprint |
+| p. 330 | heading letter `o) Der Wert der Situation.` (as p. 76; right-hand stroke beside the counter 3 px) | `c) Der Wert der Situation.` | misprint |
+| p. 334 | `desglcichen das, was Schleiermacher das Gut der „Offenbarung“ genannt hat` (`c` for `e`, as p. 229) | `desgleichen das, …` | misprint |
+| p. 335 | `auf wcl- cher sie beruhen` (`c` for `e`, as p. 229) | `auf welcher sie beruhen` | misprint |
+| p. 339 | `einen bestimmten, pseziellen Wert` (`p` and long `s` transposed) | `… speziellen Wert` | misprint |
+| p. 340 | `Ein wenig näher kommt dem Ziel viellcicht der Leibnizische Begriff` (`c` for `e`, as p. 229) | `… vielleicht …` | misprint |
+| p. 341 | heading letter `o) Die Äquivokationen des Guten.` (as p. 76; right-hand stroke 2 px) | `c) Die Äquivokationen des Guten.` | misprint |
+| p. 343 | `Sonst könnte der Mensch als teleologisches Wescn nicht Freiheit haben` (`c` for `e`, as p. 229) | `… Wesen nicht Freiheit haben` | misprint |
+| p. 344 | `Wesen des Guten, vorüber noch zu handeln sein wird` (Fraktur `v` for `w`; cf. `worden` on the same page) | `… worüber noch zu handeln sein wird` | misprint |
