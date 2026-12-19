@@ -83,8 +83,8 @@ accordingly (e.g. ÷4 for Max 20x).
 | 4 | 00 (preface only) | 3 | see round 3 | fresh-chat per-block cost therefore ≲5, est. ≈4 for a clean 25-page round |
 | 5 | 03 | 25 | to be read off the usage screen by the maintainer | fresh context after an overnight pause in the same chat |
 | 6 | 13/14 (ch. 36 only) | 19 (20 pages touched, first and last only half) | to be read off the usage screen by the maintainer | same chat as round 5, after a context compaction; pages 309–311 had to be viewed twice |
-| 7 | 04 | 25 | started at 50 % of the *total* weekly allowance (Fable allowance used up, run on Opus); end value to be read off by the maintainer | first round on Claude Opus 5.5; same chat, fresh context after a two-day pause; first half of a "große Runde" (rounds 7 + 8) |
-| 8 | 05 | 25 | rounds 7 + 8 together from 50 % of the total weekly allowance; end value to be read off by the maintainer | Claude Opus 5.5; second half of the "große Runde"; context compacted once mid-block |
+| 7 | 04 | 25 | started at 50 % of the *total* weekly allowance (Fable allowance used up, run on Opus); rounds 7 + 8 together: 50 % → 51 % (≈ 1 point for 50 pages) | first round on Claude Opus 5.5; same chat, fresh context after a two-day pause; first half of a "große Runde" (rounds 7 + 8) |
+| 8 | 05 | 25 | see row 7: rounds 7 + 8 together 50 % → 51 % of the total weekly allowance | Claude Opus 5.5; second half of the "große Runde"; context compacted once mid-block |
 
 Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
