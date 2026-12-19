@@ -98,3 +98,5 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 434 | heading letter `o) Wahrung der Distanz.` (as p. 76; closed counter, right-hand stroke 4 px; the sequence is a, b, c) | `c) Wahrung der Distanz.` | misprint |
 | p. 439 | `sondern das richtig ausbalancierte, taktvolle Verhaiten zum Scherz` (a short stem with a faint dot where the ascender of `l` should be, 8×) | `… taktvolle Verhalten zum Scherz` | misprint |
 | p. 443 | `die Verlängerung der Richtung, die dem Ausatz nach in allem Streben schon liegt` (`u` for `n`, probably a turned letter) | `… die dem Ansatz nach …` | misprint |
+| p. 452 | `in den Konflikt zweier Solidaritäten: der simu-tanen und der geschichtlichen` (split `simu-` / `tanen` at a line end; no `l` on either side, checked at 4×) | `… der simultanen und der geschichtlichen.` | misprint |
+| p. 459 | heading letter `o) „Eine unnützliche Tugend“.` (as pp. 76, 434; closed counter, right-hand stroke 4 px; the sequence is a, b, c; the OCR reads `c)`) | `c) „Eine unnützliche Tugend“.` | misprint |
