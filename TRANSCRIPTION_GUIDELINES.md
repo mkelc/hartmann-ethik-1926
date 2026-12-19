@@ -90,8 +90,8 @@ errors to watch for during proofreading:
 | `ſ`/`f` confusion yielding a *valid* word (check the sense, then the crossbar) | `ausgehen`, `Aussehen`, `reist`, `herauslangen`, `ausgelesen` | `aufgehen`, `Aufsehen`, `reift`, `herauflangen`, `aufgelesen` |
 | `ck` read as `ď`/`c`/`ct`, `k` as `f` | `zurüď`, `Ausdruď`, `erwect`, `Zwede`, `Wellenfreisen` | `zurück`, `Ausdruck`, `erweckt`, `Zwecke`, `Wellenkreisen` |
 | `k` read as `l`, yielding a *valid* word | `Altprobleme` | `Aktprobleme` |
-| `tz` read as `ß`/`v`/`nt`/`g` (further forms; `g` and `h` again yield *valid* words) | `nüßen`, `schäßen`, `Durchsevens`, `Gesent`, `Verlegung`, `sehen`, `übersehen` | `nützen`, `schätzen`, `Durchsetzens`, `Gesetzt`, `Verletzung`, `setzen`, `übersetzen` |
-| `I` read as `F`; Latin letters replaced by look-alike Cyrillic | `Fhre`, `Frrwege`, `Кар.` | `Ihre`, `Irrwege`, `Kap.` |
+| `tz` read as `ß`/`v`/`nt`/`g`/`y` (further forms; `g` and `h` again yield *valid* words) | `nüßen`, `schäßen`, `Durchsevens`, `Gesent`, `Verlegung`, `sehen`, `übersehen`, `Vorausseyung` | `nützen`, `schätzen`, `Durchsetzens`, `Gesetzt`, `Verletzung`, `setzen`, `übersetzen`, `Voraussetzung` |
+| `I` read as `F`; Latin letters replaced by look-alike Cyrillic; Greek letters replaced by look-alike Latin `o`, `v`, `a`, `s` | `Fhre`, `Frrwege`, `Кар.`, `voῦs`, `εὔλoγoν` | `Ihre`, `Irrwege`, `Kap.`, `νοῦς`, `εὔλογον` |
 | Pencil marks and specks of the library copy read as characters | `✓ aktuell`, `Phänomene \| und`, `séelischen`, `lUrsprünge` | delete; check the word on the image |
 | Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q`; rarer: `K`→`H`, `T`→`L` (also in headings), `Z`→digit `3` | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann`, `Hausalnexus`, `Leleologische`, `3wede` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann`, `Kausalnexus`, `Teleologische`, `Zwecke` |
 | Inter-word spaces lost in tightly set lines (not only in Sperrdruck) | `dermenschlichen`, `Wohat`, `imWertgefühl unsererZeit` | `der menschlichen`, `Wo hat`, `im Wertgefühl unserer Zeit` |

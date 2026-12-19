@@ -32,3 +32,9 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 184 | heading letter `o) Vernichtung des Menschen und Inversion des kategorialen Grundgesetzes.` (as p. 76) | `c) Vernichtung des Menschen …` | misprint |
 | p. 197 | heading letter `o) Die Aufhebung des Gleichgewichts von Möglichkeit und Notwendigkeit im aktualen Seinsollen.` (as p. 76) | `c) Die Aufhebung des Gleichgewichts …` | misprint |
 | p. 198 | `das Zurückbleiben der Möglichkeit und des Überschießen der Notwendigkeit` (article) | `… und das Überschießen …` | misprint |
+| p. 208 | heading letter `o) Akte und Personen als Gegenstände.` (as p. 76) | `c) Akte und Personen als Gegenstände.` | misprint |
+| p. 214 | `emotionale Gewißtheit (wie im Wertgefühl)` (stray `t`) | `emotionale Gewißheit …` | misprint |
+| p. 215 | `die hrerseits den Beweis ihrer Haltbarkeit schuldig bleibt` (initial `i` dropped) | `die ihrerseits …` | misprint |
+| p. 217 | `auf Grund eines Wesenszusammenshanges mitgegeben` (intrusive `s`; inside the quotation from Scheler) | `… Wesenszusammenhanges …` | misprint |
+| p. 220 | heading letter `o) „Personen höherer Ordnung“ und Bewußtsein höherer Ordnung.` (as p. 76) | `c) „Personen höherer Ordnung“ …` | misprint |
+| p. 224 | `und diese Anologie genügt ihm` | `… Analogie …` | misprint |
