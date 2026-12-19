@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 2 (proofreading) — in progress, 6 of 31 blocks proofread (pp. 1–150) plus the preface of Block 00 and ch. 36 (pp. 309–328, read out of order) · **Last update:** 2026-12-19 (Round 9)
+**Phase:** 2 (proofreading) — in progress, 7 of 31 blocks proofread (pp. 1–175) plus the preface of Block 00 and ch. 36 (pp. 309–328, read out of order) · **Last update:** 2026-12-19 (Round 10)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -42,7 +42,7 @@ Status: `open` → `in progress` → `proofread` → `merged`.
 | 04 | 76–100 | 94–118 | #5 | proofread | Claude |
 | 05 | 101–125 | 119–143 | #6 | proofread | Claude |
 | 06 | 126–150 | 144–168 | #7 | proofread | Claude |
-| 07 | 151–175 | 169–193 | #8 | open | — |
+| 07 | 151–175 | 169–193 | #8 | proofread | Claude |
 | 08 | 176–200 | 194–218 | #9 | open | — |
 | 09 | 201–225 | 219–243 | #10 | open | — |
 | 10 | 226–250 | 244–268 | #11 | open | — |
@@ -86,6 +86,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 7 | 04 | 25 | started at 50 % of the *total* weekly allowance (Fable allowance used up, run on Opus); rounds 7 + 8 together: 50 % → 51 % (≈ 1 point for 50 pages) | first round on Claude Opus 5.5; same chat, fresh context after a two-day pause; first half of a "große Runde" (rounds 7 + 8) |
 | 8 | 05 | 25 | see row 7: rounds 7 + 8 together 50 % → 51 % of the total weekly allowance | Claude Opus 5.5; second half of the "große Runde"; context compacted once mid-block |
 | 9 | 06 | 25 | first of five rounds (9–13) run back to back from 51 % of the total weekly allowance; end value to be read off by the maintainer | Claude Opus 5.5 at **max** effort (maintainer's estimate ≈ 2 points per round) |
+| 10 | 07 | 25 | second of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 
 Forecast (as of Round 4): 696 body pages (28 blocks) + 15 front-matter pages (title, contents)
 left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5 pp per block ≈ 145 pp total ≈ 1.5 weekly allowances, spread over
@@ -104,3 +105,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 7 | 2026-12-19 | **Model: Claude Opus 5.5, effort medium.** Block 04 proofread (pp. 76–100, 25 pages): ch. 9 c–d appended to `text/120-teil1-abschnitt3.md` together with ch. 10 (III. Abschnitt now complete); new `text/130-teil1-abschnitt4.md` with the IV. Abschnitt heading, ch. 11, ch. 12 and ch. 13 a (partial; last sentence continues on p. 101). Same method as Round 5 (300 dpi, half-page crops, 2× zoom on doubtful spots, word-level diff against `ocr/`: 219 differences, all accounted for). Four misprints logged (p. 79 `Einfarbbigkeit`; heading letter `o)` → `c)` on pp. 76, 81, 92, now a recurring pattern, see issue #36 item 10); ten doubtful readings left as printed in issue #36. One OCR pattern added to guidelines section 5 (superscript edition numbers) |
 | 8 | 2026-12-19 | **Model: Claude Opus 5.5, effort medium.** Block 05 proofread (pp. 101–125, 25 pages): ch. 13 b–e appended to `text/130-teil1-abschnitt4.md` (IV. Abschnitt now complete); new `text/140-teil1-abschnitt5.md` with the V. Abschnitt heading, ch. 14 a–i and ch. 15 a (partial; last sentence continues on p. 126). Same method as Round 7 (word-level diff against `ocr/`: 164 differences, all accounted for). Three misprints logged (p. 112 `Aprioriät`; heading letter `o)` → `c)` on pp. 102 and 112); doubtful readings left as printed in issue #37. No new OCR pattern |
 | 9 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 06 proofread (pp. 126–150, 25 pages): ch. 15 b–f, ch. 16 a–f and ch. 17 a–d (partial; last sentence continues on p. 151) appended to `text/140-teil1-abschnitt5.md`. Same method as Round 7 (300 dpi, half-page crops, 2× zoom on every doubtful spacing or letter, word-level diff against `ocr/`: 183 differences, all accounted for). Four misprints logged (p. 149 `Nichseiende`; heading letter `o)` → `c)` on pp. 128, 137, 147); doubtful readings in issue #38. No new OCR pattern |
+| 10 | 2026-12-19 | **Model: Claude Opus 5.5, effort max.** Block 07 proofread (pp. 151–175, 25 pages): ch. 17 d (end) and e appended to `text/140-teil1-abschnitt5.md` (V. Abschnitt now complete); new `text/150-teil1-abschnitt6.md` with the VI. Abschnitt heading, ch. 18 a–d, ch. 19 a–g and ch. 20 a–c (partial; last sentence continues on p. 176). Same method as Round 9 (word-level diff against `ocr/`: 182 differences, all accounted for). Two misprints logged (heading letter `o)` → `c)` on p. 157; p. 166 `Aktuale` capitalized mid-sentence); doubtful readings in issue #39. Guidelines section 5: capital-misread row extended by the rarer `K`→`H` and `T`→`L` (`Hausalnexus`, `Leleologische`) |

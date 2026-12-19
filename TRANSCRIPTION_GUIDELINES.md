@@ -93,7 +93,7 @@ errors to watch for during proofreading:
 | `tz` read as `ß`/`v`/`nt`/`g` (further forms; `g` and `h` again yield *valid* words) | `nüßen`, `schäßen`, `Durchsevens`, `Gesent`, `Verlegung`, `sehen`, `übersehen` | `nützen`, `schätzen`, `Durchsetzens`, `Gesetzt`, `Verletzung`, `setzen`, `übersetzen` |
 | `I` read as `F`; Latin letters replaced by look-alike Cyrillic | `Fhre`, `Frrwege`, `Кар.` | `Ihre`, `Irrwege`, `Kap.` |
 | Pencil marks and specks of the library copy read as characters | `✓ aktuell`, `Phänomene \| und`, `séelischen`, `lUrsprünge` | delete; check the word on the image |
-| Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q` | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann` |
+| Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q`; rarer: `K`→`H`, `T`→`L` (also in headings) | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann`, `Hausalnexus`, `Leleologische` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann`, `Kausalnexus`, `Teleologische` |
 | Inter-word spaces lost in tightly set lines (not only in Sperrdruck) | `dermenschlichen`, `Wohat`, `imWertgefühl unsererZeit` | `der menschlichen`, `Wo hat`, `im Wertgefühl unserer Zeit` |
 | Running heads, page numbers and signature marks read as body text | `3. Kap. Der berechtigte Sinn des Normativen. 29`, `Hartmann, Ethik. 3`, `3*` | delete (page number goes into the `{p. N}` marker) |
 | Dashes read as `-`, dropped, or the phrase between a dash pair torn out onto separate lines | `das Bewußtsein des und damit … Gebotes -`, `kontemplativ, so ist` | restore `—` and word order from scan |

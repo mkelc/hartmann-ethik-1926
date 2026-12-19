@@ -27,3 +27,5 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 137 | heading letter `o) Vom idealen Ansichsein überhaupt.` (as p. 76) | `c) Vom idealen Ansichsein überhaupt.` | misprint |
 | p. 147 | heading letter `o) Werte als Prinzipien der ethisch aktualen Sphäre.` (as p. 76) | `c) Werte als Prinzipien der ethisch aktualen Sphäre.` | misprint |
 | p. 149 | `Sie können auch das Nichseiende ins Sein umsetzen.` (letter `t` dropped) | `… das Nichtseiende …` | misprint |
+| p. 157 | heading letter `o) Spannweite, Aktualitätsgrad und ethische Dimension des Seinsollens.` (as p. 76) | `c) Spannweite, Aktualitätsgrad und ethische Dimension des Seinsollens.` | misprint |
+| p. 166 | `Das Aktuale Seinsollen aber haftet eben diesem Wertvollsein als solchem an` (adjective capitalized mid-sentence) | `Das aktuale Seinsollen …` | misprint |
