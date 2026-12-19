@@ -20,3 +20,6 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 79 | `in der grauen Einfarbbigkeit des Nützlichen` | `… Einfarbigkeit …` | misprint |
 | p. 81 | heading letter `o) Die Wiederkehr der unterschlagenen Werte.` (as p. 76) | `c) Die Wiederkehr der unterschlagenen Werte.` | misprint |
 | p. 92 | heading letter `o) Die Kantische Alternative.` (as p. 76) | `c) Die Kantische Alternative.` | misprint |
+| p. 102 | heading letter `o) Denken, Verstand und Apriorität.` (as p. 76) | `c) Denken, Verstand und Apriorität.` | misprint |
+| p. 112 | heading letter `o) Das Verhältnis von Apriorität und Absolutheit der Werte.` (as p. 76) | `c) Das Verhältnis von Apriorität und Absolutheit der Werte.` | misprint |
+| p. 112 | `diese Aprioriät für Güterwerte` (letter `t` dropped) | `… Apriorität …` | misprint |
