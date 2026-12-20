@@ -34,7 +34,7 @@ Es fragt sich nun: wie steht in Wirklichkeit die von Kant gegebene Lösung der A
 
 Es ist nun heute kein Geheimnis mehr, daß die philosophische Systematik Kants der Größe seiner Probleme von Anfang an nicht angemessen war. Die Probleme sprengten sie schon unter seinen Händen. Wer vom „transzendentalen Idealismus“ aus das Werk Kants ausschöpfen will, gerät schon bei den ersten Schritten in Widersprüche. Es ist das Große an Kant, daß die Konsequenz der Probleme in ihm ungleich stärker ist als die Konsequenz des Systems. Das gilt auch für das Freiheitsproblem. Und in diesem Sinne ist es nicht nur sehr wohl möglich, den Sinn der Lösung seiner dritten Antinomie aus den Fesseln des idealistischen Systems herauszulösen, sondern es ist auch notwendig — wenigstens wenn man ihre philosophische, überzeitliche und übergeschichtliche Bedeutung verstehen will[^p592n1].
 
-[^p592n1]: Näheres zu dieser Art des Vorgehens in des Verf. Diesseits von Idealismus und Realismus, von Beitrag zur Scheidung des Geschichtlichen und Übergeschichtlichen in der Kantischen Philosophie“, Kantstudien XXIX, Heft 1/2, 1924; insbesondere Abschnitt 1 und 6.
+[^p592n1]: Näheres zu dieser Art des Vorgehens in des Verf. „Diesseits von Idealismus und Realismus, ein Beitrag zur Scheidung des Geschichtlichen und Übergeschichtlichen in der Kantischen Philosophie“, Kantstudien XXIX, Heft 1/2, 1924; insbesondere Abschnitt 1 und 6.
 
 <!-- Footnote p592n1 runs over to p. 593 from „…lichen in der Kantischen Philosophie“ on. -->
 
