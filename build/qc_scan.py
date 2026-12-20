@@ -20,6 +20,8 @@ Candidate classes
            OCR does not have (dropped or doubled lines)
   context  a frequent word in a neighbourhood where its Fraktur look-alike is the
            usual one (aus Kosten / auf Kosten)
+  antiqua  a word that the book otherwise sets in Antiqua stands outside an Antiqua span
+           here, or the other way round (in infinitum / Apriori)
   markup   unbalanced emphasis, quotation marks or brackets, doubled words, stray
            spaces, leftover line-end hyphens, mixed scripts
 """
@@ -149,6 +151,20 @@ def build_vocab(pages):
     return freq, lower, bigr
 
 
+ANTIQUA_SPAN = re.compile(r"\[([^\]\[]*)\]\{\.antiqua\}")
+
+
+def antiqua_stats(pages):
+    """How often each word stands inside / outside an Antiqua span in the whole book."""
+    inside, outside = collections.Counter(), collections.Counter()
+    for p in pages.values():
+        for _, _, raw in p["raw"]:
+            for m in ANTIQUA_SPAN.finditer(raw):
+                inside.update(w.lower() for w in WORD.findall(m.group(1)))
+            outside.update(w.lower() for w in tokens(ANTIQUA_SPAN.sub(" ", raw)))
+    return inside, outside
+
+
 def neighbours(word: str) -> set[str]:
     """Words one Fraktur confusion away (case kept)."""
     res = set()
@@ -201,7 +217,7 @@ def ctx(toks: list[str], i: int, j: int, n: int = 5) -> str:
     return " ".join(toks[max(0, i - n):i]) + " ⟦" + " ".join(toks[i:j]) + "⟧ " + " ".join(toks[j:j + n])
 
 
-def scan_page(page: str, pages, freq, lower, bigr) -> list[dict]:
+def scan_page(page: str, pages, freq, lower, bigr, anti=None) -> list[dict]:
     cands: list[dict] = []
     p = pages[page]
     toks = tokens(p["body"]) + [t for n in p["notes"] for t in tokens(n)]
@@ -295,6 +311,19 @@ def scan_page(page: str, pages, freq, lower, bigr) -> list[dict]:
             cands.append({"page": page, "kind": "markup", "text": msg, "context": snippet.strip()[:160], "where": where})
 
         body = re.sub(r"^\[\^p\w+\]:\s*", "", raw)
+        if anti:
+            inside, outside = anti
+            for w in tokens(ANTIQUA_SPAN.sub(" ", body)):
+                wl = w.lower()
+                if len(wl) >= 4 and not wl.isdigit() and inside[wl] >= 1 and outside[wl] <= max(2, inside[wl]):
+                    cands.append({"page": page, "kind": "antiqua", "text": w, "where": where,
+                                  "context": f"outside a span here; {inside[wl]}× inside, {outside[wl]}× outside in the book"})
+            for m in ANTIQUA_SPAN.finditer(body):
+                for w in WORD.findall(m.group(1)):
+                    wl = w.lower()
+                    if len(wl) >= 4 and inside[wl] <= 2 and outside[wl] >= 5 * inside[wl]:
+                        cands.append({"page": page, "kind": "antiqua", "text": w, "where": where,
+                                      "context": f"inside a span here; {inside[wl]}× inside, {outside[wl]}× outside in the book"})
         if body.lstrip().startswith("#") or body.strip() in ("⁂", "---"):
             continue
         if body.count("*") % 2:
@@ -393,7 +422,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pages", required=True, help="printed pages, e.g. 76-100")
     ap.add_argument("--strips", action="store_true", help="cut the scan lines of the candidates into sheets")
-    ap.add_argument("--kinds", default="diff,case,rare,gap,context,markup")
+    ap.add_argument("--kinds", default="diff,case,rare,gap,context,antiqua,markup")
     ap.add_argument("--look", action="append", default=[], metavar="PAGE:PHRASE",
                     help="cut the scan line of a phrase found by reading (repeatable); no scan report")
     ap.add_argument("--sample", action="store_true",
@@ -421,13 +450,14 @@ def main():
             print(sh)
         return
     freq, lower, bigr = build_vocab(pages)
+    anti = antiqua_stats(pages)
     kinds = set(a.kinds.split(","))
     cands = []
     for pg in range(lo, hi + 1):
         if str(pg) not in pages:
             print(f"page {pg} has no marker in text/", file=sys.stderr)
             continue
-        cands += [c for c in scan_page(str(pg), pages, freq, lower, bigr) if c["kind"] in kinds]
+        cands += [c for c in scan_page(str(pg), pages, freq, lower, bigr, anti) if c["kind"] in kinds]
     for n, c in enumerate(cands, 1):
         c["n"] = n
     OUT.mkdir(parents=True, exist_ok=True)
