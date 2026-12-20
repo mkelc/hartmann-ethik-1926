@@ -26,7 +26,7 @@
 - [x] Phase 2 — proofreading, blocks 00–30 (linear, front to back) — first pass done
       2026-12-20; the independent second QC pass is still open
 - [ ] Second pass — control of the Opus blocks 04–30, one round per block: method,
-      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11, QC 12, QC 13, QC 14, QC 15, QC 16, QC 17, QC 18, QC 19, QC 20, QC 21, QC 22, QC 23, QC 24, QC 25.
+      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11, QC 12, QC 13, QC 14, QC 15, QC 16, QC 17, QC 18, QC 19, QC 20, QC 21, QC 22, QC 23, QC 24, QC 25, QC 26.
 - [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB, web reading edition — **done
       2026-12-20** (`build/`, see `build/README.md`; published by
       `.github/workflows/pages.yml`); name index open
@@ -187,3 +187,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 55 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 23 (pp. 551–575, Opus at max effort, #84):** 9 300 words; 20 candidates from the scan and 1 from reading, all 21 looked up on the scan: no error. Sample page 569 collated in full |
 | 56 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 24 (pp. 576–600, Opus at max effort, #85):** 9 428 words; 20 candidates from the scan and 2 from reading, all 22 looked up on the scan: one ledger error — misprint in footnote 1 on p. 592 (`von Beitrag` for `ein Beitrag`, opening quotation mark missing) transcribed as printed but neither corrected nor logged; corrected and logged. Sample page 598 collated in full |
 | 57 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 25 (pp. 601–625, Opus at max effort, #86):** 9 119 words; 21 candidates from the scan and 3 from reading, all 24 looked up on the scan: no error. Sample page 619 collated in full |
+| 58 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 26 (pp. 626–650, Opus at max effort, #87):** 9 545 words; 14 candidates from the scan and 3 from reading, all 17 looked up on the scan: no error. Sample page 631 collated in full |
