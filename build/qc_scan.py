@@ -352,6 +352,9 @@ def scan_page(page: str, pages, freq, lower, bigr, anti=None) -> list[dict]:
                 flag("mixed scripts in one word", w)
             if re.search(r"[a-zäöüß][A-ZÄÖÜ]", w):
                 flag("capital inside a word", w)
+        # a Latin preposition left outside the Antiqua span of its phrase (in [abstracto])
+        for m in re.finditer(r"\b(?:in|ad|per|de|ex|sub|pro|cum) \[[a-z][a-z ]+\]\{\.antiqua\}", body):
+            flag("Latin preposition before an Antiqua span", body[max(0, m.start() - 20):m.end() + 10])
         # section letters in chapter references are set in Antiqua in the print
         for m in re.finditer(r"Kap\. ?\d+\.? ?(?:[a-z]\.[ ,—–-]*(?:und )?)+", body):
             flag("section letter of a chapter reference without Antiqua span", body[max(0, m.start() - 20):m.end() + 10])
