@@ -26,7 +26,7 @@
 - [x] Phase 2 — proofreading, blocks 00–30 (linear, front to back) — first pass done
       2026-12-20; the independent second QC pass is still open
 - [ ] Second pass — control of the Opus blocks 04–30, one round per block: method,
-      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06.
+      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07.
 - [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB, web reading edition — **done
       2026-12-20** (`build/`, see `build/README.md`; published by
       `.github/workflows/pages.yml`); name index open
@@ -168,3 +168,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 37 | 2026-12-20 | **Model: Claude Fable 5.2.** Allowance for round 36 (set-up of the second pass and QC 04), as reported by the maintainer: 2 % of the weekly total, 3 % of the Fable allowance. **QC 05 (pp. 101–125, Opus at medium effort, #66):** 9 373 words; 11 candidates from the scan and 14 from reading, all 25 looked up on the scan. No wrong word. Two markup errors corrected: p. 110 `in infinitum` is Antiqua set in Sperrdruck, the text had only the Sperrdruck (now `*[in infinitum]{.antiqua}*`); p. 121 `Wert-Apriori` is Fraktur, the text had marked `Apriori` as Antiqua. Sample page 125 collated in full: no error. `qc_scan.py` gained the class `antiqua` (a word the book otherwise sets in Antiqua stands outside a span, or the other way round), which finds this kind of fault |
 | — | 2026-12-20 | Allowance after round 37 (QC 05), as reported by the maintainer: 2 % of the weekly total, 4 % of the Fable allowance, counted from the start of the second pass. One QC round therefore costs about 1 % of the Fable allowance; the set-up with QC 04 cost 3 % |
 | 38 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 06 (pp. 126–150, Opus at max effort, #67):** 9 352 words; 13 candidates from the scan and 6 from reading, all 19 looked up on the scan: no error. Sample page 146 collated in full: no error. `qc_scan.py` no longer reports phrases that the OCR layer merely has out of order. No change to `text/` |
+| 39 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 07 (pp. 151–175, Opus at max effort, #68):** 9 595 words; 19 candidates from the scan (15 of them `setzen` where the OCR layer reads `sehen`; all right) and 3 from reading, all 22 looked up on the scan: no transcription error. One misprint of the print had been transcribed faithfully but not corrected: p. 161 `des Bewußtseins, das Erkennenden` → `des Erkennenden`, logged in `CORRECTIONS.md`. Sample page 153 collated in full: no error |
