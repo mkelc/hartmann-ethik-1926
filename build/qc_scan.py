@@ -241,7 +241,7 @@ def scan_page(page: str, pages, freq, lower, bigr, anti=None) -> list[dict]:
             box = ocr[a0]["box"] if a0 < len(ocr) else (ocr[-1]["box"] if ocr else None)
             info = {"ocr": " ".join(o), "box": box,
                     "box2": ocr[a0].get("box2") if a0 < len(ocr) else None}
-            if not t and (all(w.isdigit() for w in o) or re.fullmatch(r"Hartmann Ethik \d+", " ".join(o))):
+            if not t and (all(w.isdigit() for w in o) or re.fullmatch(r"\w?artmann Ethik \d+", " ".join(o))):
                 continue                                  # footnote digits, sheet signatures
             if "".join(o) == "".join(t):
                 continue                                  # only the word division differs
@@ -465,6 +465,18 @@ def main():
             print(f"page {pg} has no marker in text/", file=sys.stderr)
             continue
         cands += [c for c in scan_page(str(pg), pages, freq, lower, bigr, anti) if c["kind"] in kinds]
+    # a bracket or quotation that runs across a page break is open on one page and
+    # closed on the next: drop such pairs
+    unb = [c for c in cands if c["kind"] == "markup" and c["text"].startswith("unbalanced")]
+    drop = set()
+    for a_, b_ in zip(unb, unb[1:]):
+        ma = re.match(r"unbalanced (\S+): (\d+) / (\d+)", a_["text"])
+        mb = re.match(r"unbalanced (\S+): (\d+) / (\d+)", b_["text"])
+        if (ma and mb and ma.group(1) == mb.group(1) and b_["page"].isdigit() and a_["page"].isdigit()
+                and int(b_["page"]) - int(a_["page"]) == 1
+                and int(ma.group(2)) + int(mb.group(2)) == int(ma.group(3)) + int(mb.group(3))):
+            drop |= {id(a_), id(b_)}
+    cands = [c for c in cands if id(c) not in drop]
     for n, c in enumerate(cands, 1):
         c["n"] = n
     OUT.mkdir(parents=True, exist_ok=True)
