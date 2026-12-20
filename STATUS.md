@@ -1,6 +1,6 @@
 # Project Status
 
-**Phase:** 3 (typesetting) — all 31 blocks proofread (first pass; second QC pending), EPUB 3 and PDF built by `build/build.py` · **Last update:** 2026-12-20 (Round 34)
+**Phase:** 3 (typesetting) — all 31 blocks proofread; the Opus blocks 04–30 controlled in a second pass (#64), EPUB 3 and PDF built by `build/build.py` · **Last update:** 2026-12-20 (Round 34)
 
 ## Scan inventory & pagination (Phase 0/1 — done)
 
@@ -24,7 +24,7 @@
 - [x] Round 1 — pagination map & completeness check, OCR layer extraction,
       guidelines approved by maintainer, block issues #1–#31 created
 - [x] Phase 2 — proofreading, blocks 00–30 (linear, front to back) — first pass done
-      2026-12-20; the independent second QC pass is still open
+      2026-12-20; the second QC pass of the Opus blocks is done (#64)
 - [ ] Second pass — control of the Opus blocks 04–30, one round per block: method,
       tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11, QC 12, QC 13, QC 14, QC 15, QC 16, QC 17, QC 18, QC 19, QC 20, QC 21, QC 22, QC 23, QC 24, QC 25, QC 26, QC 27, QC 28, QC 29, QC 30.
 - [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB, web reading edition — **done
@@ -192,3 +192,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 60 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 28 (pp. 676–700, Opus at max effort, #89):** 9 544 words; 10 candidates from the scan and 8 from reading, all 18 looked up on the scan: no error. Sample page 694 collated in full |
 | 61 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 29 (pp. 701–725, Opus at max effort, #90):** 9 524 words; 16 candidates from the scan and 4 from reading, all 20 looked up on the scan: no error. Sample page 723 collated in full |
 | 62 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 30 (pp. 726–746, Opus at max effort, #91):** 8 063 words; 13 candidates from the scan and 9 from reading, all 22 looked up on the scan: no error. Sample page 736 collated in full |
+| — | 2026-12-20 | **Model: Claude Fable 5.2.** **Second pass closed (#64).** Controlled: the 27 Opus commits of blocks 04–30, 247 327 words; 575 candidates looked up on the scan, 28 pages collated in full. Found: no sense-changing error; one wrong word (p. 300, s/f); 10 markup or ledger faults (2 Antiqua spans, 2 Sperrdruck spans, 3 × `in abstracto`, 3 misprints of the print not corrected or not logged); apart from these, 24 section letters of chapter references without Antiqua span (a gap in the guidelines for blocks 04–14). All fixed. Verdict in #64: Opus at max effort is sufficient for this proofreading, given written markup conventions, the ledger and a second pass of this kind; at medium effort the reading text is as good, markup and ledger work looser. Limits: the method is indirect (a lower bound), full collation covers about 4 % of the text, Sperrdruck was not checked throughout. Four places where the print itself may be at fault are left as printed and raised in #92 |
