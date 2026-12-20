@@ -90,7 +90,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 11 | 08 | 25 | third of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; letter spacing of doubtful short words measured in pixels (gap profile at 300 dpi) |
 | 12 | 09 | 25 | fourth of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 13 | 10 | 25 | fifth of the five rounds 9–13; see row 9 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
-| 14 | 11 | 25 | first of ten rounds (14–23) run back to back from 58 % of the total weekly allowance; end value to be read off by the maintainer | Claude Opus 5.5 at **max** effort |
+| 14 | 11 | 25 | first of ten rounds (14–23) run back to back; rounds 14–23 together: 58 % → 74 % of the total weekly allowance (≈ 16 points for 231 pages, ≈ 1.6 points per round, ≈ 1.7 per 25 pages; end value read the next morning) | Claude Opus 5.5 at **max** effort |
 | 15 | 12 | 25 | second of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; context compacted once mid-block; new glyph check for `c` printed for `e` |
 | 16 | 13 (pp. 301–309 upper half only) | 8½ | third of the ten rounds 14–23; see row 14; a short round, since ch. 36 was already done | Claude Opus 5.5 at **max** effort |
 | 17 | 14 (pp. 328 lower half–350 only) | 22½ | fourth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort |
@@ -106,6 +106,8 @@ left; after Round 5: 671 body pages (27 blocks) + 15 front-matter pages. At ≈5
 weeks: **10–12 weeks at 2–3 rounds/week** (the measured fresh-chat cost of ≈4–5 pp per block confirms the estimate). At 2 blocks per round ("große Runde") the round count halves.
 
 Measured after Round 13 (Claude Opus 5.5, max effort): ≈ 1.4 points of the *total* weekly allowance per 25-page block, against ≈ 0.5 at medium effort (rounds 7–8); the usage display rounds to whole per cent, so both values are approximate. The 20 body blocks still open (11–30; ch. 36 in Blocks 13/14 is already done) would take ≈ 28 points at max effort.
+
+Measured after Round 23 (same setup): ≈ 1.7 points per 25 pages, slightly more than after Round 13, since the method grew (per-line page report, glyph check for `c` printed for `e`, footnote variant). The 10 body blocks still open (21–30, pp. 501–746, 246 pages) would take ≈ 17 points at max effort, plus the title page and the contents of Block 00.
 
 Round log (from Round 7 on, each entry names the model; commits carry a `Model:` trailer so a later QC pass can pick out each model's work — rounds 3–6 were done by Claude Fable 5.2, rounds 7 ff. by Claude Opus 5.5 until stated otherwise. Reasoning effort: rounds 7–8 ran on Opus at **medium** effort (their commits ffe4471, c7e59d9 and beeba21 carry no `Effort:` trailer); from Round 9 on Opus runs at **max** effort and every commit carries an `Effort:` trailer next to `Model:`):
 
