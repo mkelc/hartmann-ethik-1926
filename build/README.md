@@ -66,3 +66,12 @@ this book, whose margins carry the 1926 pages.
 The title page and the cover (`assets/titelblatt.svg`, `assets/cover.svg`) were designed
 on a Claude Design canvas; the 1926 title page comes from `text/000-titel.md`; the
 colophon is `assets/impressum.md`.
+
+## Quality control
+
+`build/qc_scan.py --pages X-Y --strips` supports the second pass over a proofread block
+(method: issue #64). It reads no image: it lists the places where the text may be
+mistranscribed (differences from the scan's OCR layer, rare words, missing or added
+words, look-alike words in an unusual neighbourhood, markup faults) and cuts the scan
+line of each into `dist/qc/` for the reviewer. `--look "PAGE:phrase"` cuts the line of a
+place found by reading; `--sample` names the page of the range that is collated in full.
