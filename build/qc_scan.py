@@ -352,6 +352,9 @@ def scan_page(page: str, pages, freq, lower, bigr, anti=None) -> list[dict]:
                 flag("mixed scripts in one word", w)
             if re.search(r"[a-zäöüß][A-ZÄÖÜ]", w):
                 flag("capital inside a word", w)
+        # section letters in chapter references are set in Antiqua in the print
+        for m in re.finditer(r"Kap\. ?\d+\.? ?(?:[a-z]\.[ ,—–-]*(?:und )?)+", body):
+            flag("section letter of a chapter reference without Antiqua span", body[max(0, m.start() - 20):m.end() + 10])
         for m in re.finditer(r"[.!?] [a-zäöü][a-zäöüß]+", body):
             before = body[max(0, m.start() - 12):m.start() + 1]
             if not re.search(r"(\b[A-Za-zäöü]{1,4}|\d|\.\.)\.$|[!?]$", before):

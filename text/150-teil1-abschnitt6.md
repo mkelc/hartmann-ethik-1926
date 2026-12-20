@@ -46,7 +46,7 @@ Für die Aktualität des Seinsollens ist diese Zwischenstellung seines Inhalts z
 
 Diese Relation wiederum setzt offenbar eine *Dimension* voraus, in der die Verschiebbarkeit spielt. Ontologisch ist es einfach eine unter vielen anderen (wertindifferenten) qualitativen Dimensionen. Es gibt interessante Versuche, sie als solche zu bestimmen, z. B. bei Aristoteles der Versuch, sie als eine Dimension des Maßes zwischen den Extremen des Zuviel und Zuwenig zu verstehen[^p158n1]. Hier hat der theoretische Gedanke weiten Spielraum. Für das Sollensproblem sind solche Versuche gleichgültig, sie betreffen nicht das ethische Wesen der Dimension. Dieses liegt einzig in der Natur des Seinsollens selbst als einer Richtung oder Tendenz auf etwas. Die Dimension des Sollens ist primär die rein axiologische zwischen Wert und Unwert. Und das Grundgesetz des Seinsollens besteht darin, daß seine Richtung innerhalb dieser Bipolarität immer eindeutig auf den positiven Pol, den Wert, weist. Nimmt man hinzu, daß das Reale, um dessen Wertgehalt es sich handelt, immer mitten inne steht zwischen beiden Polen, so ergibt sich aus diesem Gesetz der Folgesatz, daß von dem jeweiligen Niveau aus „gut“ immer das weiter aufwärts auf den Wert zu Liegende, „böse“ das weiter abwärts auf den Unwert zu Liegende ist. Gut und Böse sind, vom Realen aus gesehen, Richtungsgegensätze auf der ethischen Dimension des Seinsollens.
 
-[^p158n1]: Zur Aristotelischen Theorie der μεσότης vgl. unten Kap. 48. a.
+[^p158n1]: Zur Aristotelischen Theorie der μεσότης vgl. unten Kap. 48. [a]{.antiqua}.
 
 Das ist keine Definition von Gut und Böse. Es ist nur das Minimum, das von ihnen, auch in aller positiveren Bestimmung, wird gelten dürfen.
 

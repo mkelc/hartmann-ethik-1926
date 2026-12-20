@@ -48,7 +48,7 @@ Mit anderen Worten, der transzendentale Subjektivismus führt in der Ethik gar n
 
 Der erste Fragepunkt führt also auf die unerwartete Einsicht hinaus, daß der transzendentale Subjektivismus dem Gedanken der Willensfreiheit nicht nur nicht förderlich ist, sondern ihm geradezu im Wege steht.
 
-Daß Kant diesen mißlichen Zusammenhang übersehen konnte, lag indessen nicht an sachlicher Inkonsequenz, sondern an der radikalen Begriffsverschiebung, die er am Freiheitsbegriff selbst vorgenommen hatte. Das aber gehört in eine andere Untersuchung hinein (vgl. unten Kap. 67f. und 72b. c.).
+Daß Kant diesen mißlichen Zusammenhang übersehen konnte, lag indessen nicht an sachlicher Inkonsequenz, sondern an der radikalen Begriffsverschiebung, die er am Freiheitsbegriff selbst vorgenommen hatte. Das aber gehört in eine andere Untersuchung hinein (vgl. unten Kap. 67[f]{.antiqua}. und 72[b]{.antiqua}. [c]{.antiqua}.).
 
 #### c) Die Kantische Alternative.
 
@@ -184,7 +184,7 @@ Mit Empirismus hat diese Priorität des Gefühls nichts zu tun. Die Wertakzente,
 
 Das bedeutet aber nicht, daß es auch ein ursprüngliches, explizite vorliegendes Gesetzesbewußtsein gäbe. Es gibt ein solches für die Wert- und Sollensgesetzlichkeit genau so wenig wie für die Seins- und Erkenntnisgesetzlichkeit. Hier wie dort bedarf es einer besonderen philosophischen Methode, die diese Gesetze entdeckt und ihren Inhalt, ihre „Materie“ dem Bewußtsein und der Begriffsfassung zugänglich macht. Hier wie dort ist solche Methode sekundär. In der Ethik ist sie schon bezogen auf das primäre Wertgefühl und kann nichts anderes tun als aus dem emotionalen Gesamtphänomen *den apriorischen Gehalt herausheben*, der in ihm schon enthalten ist. Der primäre Sitz des Wert-[A priori]{.antiqua} ist und bleibt das die Wirklichkeitserfassung und Lebenseinstellung durchdringende Wertgefühl selbst. Nur in ihm ist ursprüngliche, inexplizite „sittliche Erkenntnis“, eigentliches Wissen um Gut und Böse. Und in seinem Vorhandensein in aller menschlichen Stellung- {p. 106} nahme, Gesinnung und Willenseinstellung besteht das Phänomen der lebendigen Moral. In seiner Erweiterung und Verschiebung aber besteht die innere Umwälzung, der Entwicklungsprozeß der Moral, die immer fortschreitende Umakzentuierung oder „Umwertung“ des Lebens, der Wandel der menschlichen Lebensanschauung.
 
-Das in der lebendigen Moral implizite enthaltene Wertapriori gehört daher — wie oben vorweggenommen wurde (Kap. 6. f.) — wirklich zum gegebenen Phänomen, zum Tatsachenkomplex, oder *zum* „*Faktum*“ *der ethischen Wirklichkeit*. Und die Ethik als Wissenschaft ist die gedankliche Arbeit, dieses implizite gegebene Wertapriori explizit zu machen, ihm Begriffe und Formulierungen zu prägen.
+Das in der lebendigen Moral implizite enthaltene Wertapriori gehört daher — wie oben vorweggenommen wurde (Kap. 6. [f]{.antiqua}.) — wirklich zum gegebenen Phänomen, zum Tatsachenkomplex, oder *zum* „*Faktum*“ *der ethischen Wirklichkeit*. Und die Ethik als Wissenschaft ist die gedankliche Arbeit, dieses implizite gegebene Wertapriori explizit zu machen, ihm Begriffe und Formulierungen zu prägen.
 
 Auch das Kantische Sittengesetz ist in Wahrheit nichts anderes als die sekundäre gedankliche Prägung eines solchen primär gefühlten und emotional-[a priori]{.antiqua} erschauten (z. B. in der Stimme des Gewissens deutlich aufzeigbaren) Wertes. Nicht aber ist umgekehrt die durch dieses Gesetz charakterisierte Moral eine Folge des Gesetzesbewußtseins.
 
