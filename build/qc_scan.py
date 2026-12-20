@@ -98,6 +98,7 @@ def load_pages() -> dict[str, dict]:
 
 
 def tokens(s: str) -> list[str]:
+    s = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹]", " ", s)                # edition numbers of cited books
     return WORD.findall(unicodedata.normalize("NFC", strip_markup(s)))
 
 
@@ -275,6 +276,12 @@ def scan_page(page: str, pages, freq, lower, bigr, anti=None) -> list[dict]:
                     and abs(len("".join(o)) - len("".join(t))) <= 3):
                 continue
             add("gap", b0, b1, **info)
+
+    # a phrase that the OCR layer has a few words earlier or later (it reads spaced
+    # lines out of order) shows up as one deletion and one insertion: drop both
+    moved = {c["text"] for c in cands if c["kind"] == "gap" and c["text"]} & \
+            {c.get("ocr") for c in cands if c["kind"] == "gap" and not c["text"]}
+    cands[:] = [c for c in cands if not (c["kind"] == "gap" and (c["text"] in moved or (not c["text"] and c.get("ocr") in moved)))]
 
     def where(i):
         w = boxes.get(i)
