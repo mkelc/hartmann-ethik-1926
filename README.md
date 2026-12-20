@@ -12,6 +12,18 @@ work of material value ethics alongside Scheler's *Formalismus*.
 
 It is produced **explicitly and openly with AI assistance**, and given away.
 
+## Read
+
+- **Online:** <https://mkelc.github.io/hartmann-ethik-1926/> — the full text with the
+  pagination of the 1926 first edition, linked contents, pop-up footnotes and full-text
+  search. `seite.html?s=123` opens page 123 of the first edition, which makes citations
+  linkable.
+- **EPUB and PDF:** on the start page of the online edition, built from the current text;
+  or build them yourself (see [`build/README.md`](build/README.md)).
+
+The whole text has been proofread once against the scan; an independent second pass is
+still open, so please report errors as issues.
+
 ## Why
 
 Hartmann died in 1950; his work has been in the public domain since 2021. Yet the *Ethik*
@@ -39,7 +51,8 @@ openly acknowledged, commit by commit:
    Corrected text lives in `text/`.
 3. **Review:** humans direct the work, read along, and file corrections as issues.
    Automated consistency checks run over every contribution.
-4. **Build:** PDF and EPUB are generated from `text/` by the scripts in `build/`.
+4. **Build:** PDF, EPUB and the web edition are generated from `text/` by the scripts in
+   `build/`; a GitHub Actions workflow republishes them whenever the text changes.
 
 What this is: a lightly normalized reading edition — wording and pagination of the 1926
 printing preserved; obvious misprints corrected and strongly antiquated spellings

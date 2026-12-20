@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
-"""Build the EPUB 3 and the PDF of the edition from text/.
+"""Build the EPUB 3, the PDF and the web reading edition from text/.
 
-    python3 build/build.py            # both, into dist/
+    python3 build/build.py            # all three, into dist/
     python3 build/build.py --epub     # EPUB only
     python3 build/build.py --pdf      # PDF only
+    python3 build/build.py --html     # web edition only (dist/html; copies an EPUB/PDF already in dist/)
     python3 build/build.py --check    # also run EPUBCheck (needs java and EPUBCHECK_JAR)
 
 Requirements: Python 3.10+, pandoc 3, rsvg-convert, and for the PDF LuaLaTeX
 with luaotfload (TeX Live with koma-script, microtype, babel-german, hyph-utf8
 (German, 1901 patterns), pdfpages, hyperref, bookmark, enumitem, xcolor). The
+web edition's search index needs npx (Node.js), which fetches Pagefind. The
 fonts (EB Garamond, OFL) are in build/assets/fonts/. See build/README.md.
 
-One source, two outputs: build/filter.lua turns the conventions of
-TRANSCRIPTION_GUIDELINES.md (page markers, Sperrdruck, Antiqua, …) into XHTML
-for the EPUB and into LaTeX for the PDF. The table of contents of both is
-generated from the headings of the text, not copied from the printed one.
+One source, three outputs: build/filter.lua turns the conventions of
+TRANSCRIPTION_GUIDELINES.md (page markers, Sperrdruck, Antiqua, …) into HTML
+for the EPUB and the web edition and into LaTeX for the PDF. The table of
+contents is generated from the headings of the text, not copied from the
+printed one.
 """
 from __future__ import annotations
 
@@ -22,6 +25,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import html
+import json
 import os
 import re
 import shutil
@@ -355,8 +359,16 @@ def xhtml_doc(title: str, content: str, body: str = "") -> str:
     return doc
 
 
-def build_epub(md_files, headings, check: bool) -> Path:
-    print("EPUB: converting text …", flush=True)
+_converted = None
+
+
+def convert_units(md_files, headings):
+    """Split the text into reading units (1926 title page, preface, introduction, one
+    unit per chapter) and convert each to an HTML fragment. Shared by EPUB and web."""
+    global _converted
+    if _converted:
+        return _converted
+    print("Converting the text …", flush=True)
     units: list[tuple[str, str]] = []
     for name, md in md_files:
         units.extend(split_units(name, md))
@@ -371,15 +383,7 @@ def build_epub(md_files, headings, check: bool) -> Path:
         h.unit = hid_unit[h.id]
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
-        frags = list(ex.map(lambda u: pandoc(u[1], "html5"), units))
-
-    out = WORK / "epub"
-    if out.exists():
-        shutil.rmtree(out)
-    (out / "META-INF").mkdir(parents=True)
-    oebps = out / "OEBPS"
-    for d in ("text", "styles", "fonts", "images"):
-        (oebps / d).mkdir(parents=True)
+        frags = [fix_footnotes(f) for f in ex.map(lambda u: pandoc(u[1], "html5"), units)]
 
     unit_title = {}
     for h in headings:
@@ -388,9 +392,25 @@ def build_epub(md_files, headings, check: bool) -> Path:
         else:
             unit_title.setdefault(h.unit, md_plain(label(h)))
     unit_title["titelblatt-1926"] = "Titelblatt der Erstausgabe"
-    page_ids: list[tuple[str, str]] = []   # (page, unit)
-    for (u, _), frag in zip(units, frags):
-        frag = fix_footnotes(frag)
+    page_ids: list[tuple[str, str]] = []   # (page, unit) in reading order
+    for u, frag in zip(names, frags):
+        page_ids += [(p, u) for p in re.findall(r'id="s([0-9IVXL]+)"', frag)]
+    _converted = (names, frags, unit_title, page_ids)
+    return _converted
+
+
+def build_epub(md_files, headings, check: bool) -> Path:
+    names, frags, unit_title, page_ids = convert_units(md_files, headings)
+    print("EPUB: packaging …", flush=True)
+    out = WORK / "epub"
+    if out.exists():
+        shutil.rmtree(out)
+    (out / "META-INF").mkdir(parents=True)
+    oebps = out / "OEBPS"
+    for d in ("text", "styles", "fonts", "images"):
+        (oebps / d).mkdir(parents=True)
+
+    for u, frag in zip(names, frags):
         etype, role = section_type(u)
         first = re.search(r'<h\d id="([^"]+)"', frag)
         attrs = ""
@@ -400,7 +420,6 @@ def build_epub(md_files, headings, check: bool) -> Path:
         content = f'<section class="unit"{attrs}>\n{frag}</section>'
         (oebps / "text" / f"{u}.xhtml").write_text(
             xhtml_doc(unit_title.get(u, "Ethik"), content, body), encoding="utf-8")
-        page_ids += [(p, u) for p in re.findall(r'id="s([0-9IVXL]+)"', frag)]
 
     # generated front matter
     env = fontconfig_env()
@@ -642,19 +661,257 @@ def build_pdf(md_files) -> Path:
     return pdf
 
 
+# --------------------------------------------------------------------- WEB ----
+SITE_URL = "https://mkelc.github.io/hartmann-ethik-1926/"
+PAGEFIND = "pagefind@1.6.0"
+
+PAGE = """<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta property="og:type" content="book">
+<meta property="og:title" content="{og_title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{site}assets/umschlag.png">
+<meta property="og:url" content="{site}{href}">
+<link rel="canonical" href="{site}{href}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/edition.css">
+<link rel="stylesheet" href="assets/web.css">
+{head}<script src="assets/web.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Zum Text</a>
+<header class="kopf">
+<a class="marke" href="index.html"><span class="marke-autor">Hartmann ·</span> <span class="marke-titel">Ethik</span></a>
+<nav class="werkzeuge" aria-label="Werkzeuge">
+<a href="inhalt.html">Inhalt</a>{search_link}
+<form class="seite-form" action="seite.html" method="get" role="search" aria-label="Seite der Erstausgabe aufschlagen">
+<label for="seite-eingabe">S.</label><input id="seite-eingabe" name="s" inputmode="numeric" autocomplete="off" title="Seite der Erstausgabe von 1926"><button type="submit" aria-label="Seite aufschlagen">→</button>
+</form>
+</nav>
+</header>
+{nav_top}<main id="text"{main_attrs}>
+{content}
+</main>
+{nav_bottom}<footer class="fuss">
+<p>Nicolai Hartmann: <i>Ethik</i>, nach der Erstausgabe Berlin und Leipzig 1926. Freie Edition, CC0. <a href="impressum.html">Impressum</a> · <a href="{repo}">Quelltext und Fehlermeldungen</a></p>
+</footer>
+</body>
+</html>
+"""
+
+WEB_ROLES = {"vorwort": "doc-preface", "einleitung": "doc-introduction"}
+
+
+def web_fragment(frag: str) -> str:
+    """EPUB fragment → HTML: drop epub:type, give page markers a readable label."""
+    frag = re.sub(r'\s+epub:type="[^"]*"', "", frag)
+    frag = frag.replace(' xml:lang="en"', "")
+    return re.sub(r'<span class="pb" role="doc-pagebreak" id="s([0-9IVXL]+)" aria-label="[^"]*">',
+                  r'<span class="pb" role="doc-pagebreak" id="s\1" aria-label="Seite \1" title="Seite \1 der Erstausgabe">',
+                  frag)
+
+
+def size_de(n: int) -> str:
+    return f"{n / 1048576:.1f}".replace(".", ",") + " MB"
+
+
+def build_html(md_files, headings, search: bool) -> Path:
+    names, frags, unit_title, page_ids = convert_units(md_files, headings)
+    print("Web: writing the reading edition …", flush=True)
+    out = DIST / "html"
+    if out.exists():
+        shutil.rmtree(out)
+    (out / "assets").mkdir(parents=True)
+    (out / "fonts").mkdir()
+    for f in ("EBGaramond12-Regular.woff2", "EBGaramond12-Italic.woff2"):
+        shutil.copy(FONTS / f, out / "fonts" / f)
+    css = (ASSETS / "edition.css").read_text(encoding="utf-8")
+    css = re.sub(r"url\(\.\./fonts/(EBGaramond12-\w+)\.otf\)", r'url(../fonts/\1.woff2) format("woff2")', css)
+    (out / "assets" / "edition.css").write_text(css, encoding="utf-8")
+    for f in ("web.css", "web.js"):
+        shutil.copy(ASSETS / f, out / "assets" / f)
+    shutil.copy(ASSETS / "favicon.svg", out / "favicon.svg")
+    run(["rsvg-convert", "-w", "600", "-h", "900", "-o", str(out / "assets" / "umschlag.png"),
+         str(ASSETS / "cover.svg")], env=fontconfig_env())
+    downloads = []
+    for ext in ("epub", "pdf"):
+        f = DIST / f"{NAME}.{ext}"
+        if f.exists():
+            shutil.copy(f, out / f.name)
+            downloads.append((f.name, ext.upper(), f.stat().st_size))
+
+    titles = dict(unit_title, inhalt="Inhalt", impressum="Impressum", seite="Seite aufschlagen",
+                  suche="Suche", index="Ethik")
+    order = ["titelblatt-1926", "vorwort", "inhalt", "einleitung"] + [u for u in names if u.startswith("kap-")]
+    missing = set(names) - set(order)
+    if missing:
+        raise SystemExit(f"web: units without a place in the reading order: {sorted(missing)}")
+
+    def short(u):
+        if u.startswith("kap-"):
+            return f"{int(u[4:])}. Kapitel"
+        return {"titelblatt-1926": "Titelblatt 1926"}.get(u, titles[u])
+
+    def blaettern(u, where):
+        i = order.index(u)
+        prev = order[i - 1] if i > 0 else None
+        nxt = order[i + 1] if i + 1 < len(order) else None
+        parts = []
+        if prev:
+            parts.append(f'<a class="zurueck" rel="prev" href="{prev}.html" title="{html.escape(titles[prev])}">'
+                         f'← {html.escape(short(prev))}</a>')
+        if nxt:
+            parts.append(f'<a class="weiter" rel="next" href="{nxt}.html" title="{html.escape(titles[nxt])}">'
+                         f'{html.escape(short(nxt))} →</a>')
+        cls = "blaettern" + (" blaettern-unten" if where == "unten" else "")
+        return f'<nav class="{cls}" aria-label="Blättern ({where})">{"".join(parts)}</nav>\n'
+
+    def page(name, title, content, desc=None, head="", main_attrs="", nav=False):
+        full = "Nicolai Hartmann: Ethik (1926)" if name == "index" else f"{title} – Nicolai Hartmann: Ethik (1926)"
+        if nav:
+            i = order.index(name)
+            if i > 0:
+                head += f'<link rel="prev" href="{order[i - 1]}.html">\n'
+            if i + 1 < len(order):
+                head += f'<link rel="next" href="{order[i + 1]}.html">\n'
+        doc = PAGE.format(
+            title=html.escape(full), og_title=html.escape(full), site=SITE_URL,
+            href="" if name == "index" else f"{name}.html",
+            desc=html.escape(desc or f"{title}. Aus Nicolai Hartmanns Ethik (1926), freie Edition mit der "
+                                     "Seitenzählung der Erstausgabe."),
+            head=head, main_attrs=main_attrs, content=content, repo=REPO_URL,
+            search_link='\n<a href="suche.html">Suche</a>' if search else "",
+            nav_top=blaettern(name, "oben") if nav else "",
+            nav_bottom=blaettern(name, "unten") if nav else "")
+        (out / f"{name}.html").write_text(doc, encoding="utf-8")
+
+    # the text
+    for u, frag in zip(names, frags):
+        first = re.search(r'<h\d id="([^"]+)"', frag)
+        role = WEB_ROLES.get(u, "" if u == "titelblatt-1926" else "doc-chapter")
+        attrs = (f' role="{role}"' if role else "") + (f' aria-labelledby="{first.group(1)}"' if first and role else "")
+        head = f'<meta data-pagefind-meta="title[content]" content="{html.escape(titles[u])}">\n'
+        page(u, titles[u], f'<section class="unit"{attrs}>\n{web_fragment(frag)}</section>',
+             head=head, main_attrs=" data-pagefind-body", nav=True)
+
+    # contents
+    toc = visible_toc(toc_tree(headings)).replace(".xhtml#", ".html#")
+    page("inhalt", "Inhalt", toc, desc="Inhalt von Nicolai Hartmanns Ethik (1926), mit den Seiten der Erstausgabe.",
+         nav=True)
+
+    # colophon
+    imp = pandoc(impressum_md("hier in eckigen Klammern im Text; ein Klick auf eine Seitenzahl setzt einen "
+                              "zitierbaren Link auf die Stelle, und über „S.“ oben lässt sich jede Seite "
+                              "aufschlagen"), "html5")
+    imp = imp.replace("das Titelblatt von 1926 folgt nach diesem Impressum.",
+                      'das Titelblatt von 1926 steht vor dem <a href="vorwort.html">Vorwort</a>.')
+    page("impressum", "Impressum", '<section class="impressum" role="doc-colophon" aria-label="Impressum">\n'
+         + imp + "</section>")
+
+    # start page
+    files = " · ".join(f'<a href="{n}" download>{label}</a> ({size_de(size)})' for n, label, size in downloads)
+    rev = git_rev()
+    start = f"""<div class="start-raster">
+<img class="umschlag" src="assets/umschlag.png" width="600" height="900" alt="Umschlag: Nicolai Hartmann, Ethik. Nach der Erstausgabe 1926. Freie Edition.">
+<div class="start-text">
+<p class="ts-autor">Nicolai Hartmann</p>
+<h1 class="ts-titel">Ethik</h1>
+<p class="ts-unter">Nach der Erstausgabe Berlin und Leipzig 1926</p>
+<p>Freie, KI-gestützte Edition: der vollständige Text mit der Seitenzählung der Erstausgabe, Fußnoten und
+einem Inhaltsverzeichnis bis zu den Unterabschnitten.</p>
+<p class="knoepfe"><a class="knopf knopf-haupt" href="vorwort.html">Lesen</a> <a class="knopf" href="inhalt.html">Inhalt</a>{' <a class="knopf" href="suche.html">Suche</a>' if search else ''}</p>
+{f'<p>Herunterladen: {files}</p>' if files else ''}
+<p class="stand">Der Text ist einmal vollständig Wort für Wort gegen den Scan der Erstausgabe korrigiert; eine
+zweite, unabhängige Prüfung steht aus. Fehler bitte als <a href="{REPO_URL}/issues">Issue</a> melden.
+Fassung vom {today_de(dt.date.today())}, Quellstand {rev}. <a href="impressum.html">Impressum</a></p>
+</div>
+</div>"""
+    page("index", "Ethik", start, main_attrs=' class="start"',
+         desc="Nicolai Hartmanns Ethik (1926) als freie Leseausgabe: vollständiger Text mit der Seitenzählung "
+              "der Erstausgabe, Fußnoten, verlinktem Inhalt, dazu EPUB und PDF.")
+
+    # page jump: seite.html?s=123 opens page 123 of the 1926 printing
+    seiten = json.dumps({p: u for p, u in page_ids}, separators=(",", ":"))
+    jump = f"""<h1>Seite der Erstausgabe aufschlagen</h1>
+<p id="seite-meldung">Die Erstausgabe von 1926 hat die Seiten III–VII (Titelblatt und Vorwort) und 1–746. Gib oben
+bei „S.“ eine Seitenzahl ein. Links der Form <code>seite.html?s=123</code> führen direkt zu einer Seite und eignen
+sich zum Zitieren.</p>
+<script>
+(function () {{
+  var seiten = {seiten};
+  var q = new URLSearchParams(location.search).get('s');
+  if (q === null) return;
+  var s = q.replace(/[^0-9IVXLivxl]/g, '').toUpperCase();
+  if (seiten[s]) {{ location.replace(seiten[s] + '.html#s' + s); return; }}
+  document.getElementById('seite-meldung').textContent = 'Eine Seite \u201e' + q + '\u201c hat die Erstausgabe nicht. '
+    + 'Sie hat die Seiten III\u2013VII und 1\u2013746.';
+}})();
+</script>"""
+    page("seite", "Seite aufschlagen", jump, main_attrs=' class="seite"')
+
+    if search:
+        page("suche", "Suche", """<h1>Suche im Text</h1>
+<div id="suchfeld"></div>
+<noscript><p>Die Suche braucht JavaScript.</p></noscript>
+<script src="pagefind/pagefind-ui.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+  var ui = new PagefindUI({ element: '#suchfeld', showSubResults: true, showImages: false, autofocus: true,
+                           baseUrl: new URL('.', location.href).pathname });
+  var q = new URLSearchParams(location.search).get('q');
+  if (q) ui.triggerSearch(q);
+});
+</script>""", head='<link rel="stylesheet" href="pagefind/pagefind-ui.css">\n', main_attrs=' class="suche"')
+
+    page("404", "Nicht gefunden", '<h1>Diese Seite gibt es nicht</h1>\n<p>Weiter zum <a href="inhalt.html">Inhalt</a> '
+         'oder zur <a href="index.html">Startseite</a>.</p>', head='<base href="/hartmann-ethik-1926/">\n',
+         main_attrs=' class="fehlt"')
+
+    pages = ["index", "inhalt"] + order[:2] + order[3:] + ["impressum"]
+    (out / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{SITE_URL}{'' if n == 'index' else n + '.html'}</loc></url>\n" for n in pages)
+        + "</urlset>\n", encoding="utf-8")
+    (out / ".nojekyll").write_text("", encoding="utf-8")
+
+    if search:
+        print("Web: building the search index (Pagefind) …", flush=True)
+        r = subprocess.run(["npx", "--yes", PAGEFIND, "--site", str(out)], capture_output=True, text=True)
+        if r.returncode != 0:
+            sys.stderr.write(r.stdout[-3000:] + r.stderr[-3000:])
+            raise SystemExit("pagefind failed")
+        m = re.search(r"Indexed (\d+) pages?", r.stdout)
+        print(f"Web: search index over {m.group(1) if m else '?'} pages")
+    n = len(list(out.glob("*.html")))
+    print(f"Web: {out} ({n} pages{', ' + ', '.join(l for _, l, _ in downloads) + ' included' if downloads else ''})")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--epub", action="store_true")
     ap.add_argument("--pdf", action="store_true")
+    ap.add_argument("--html", action="store_true", help="web reading edition in dist/html")
     ap.add_argument("--check", action="store_true", help="validate the EPUB with EPUBCheck")
+    ap.add_argument("--no-search", action="store_true", help="web edition without the Pagefind search")
     a = ap.parse_args()
-    both = not (a.epub or a.pdf)
+    every = not (a.epub or a.pdf or a.html)
     md_files, headings = load()
     print(f"{len(md_files)} source files, {len(headings)} headings")
-    if a.epub or both:
+    if a.epub or every:
         build_epub(md_files, headings, a.check)
-    if a.pdf or both:
+    if a.pdf or every:
         build_pdf(md_files)
+    if a.html or every:
+        search = not a.no_search and shutil.which("npx") is not None
+        if not search and not a.no_search:
+            print("Web: npx not found, building without search")
+        build_html(md_files, headings, search)
 
 
 if __name__ == "__main__":

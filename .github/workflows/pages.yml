@@ -1,0 +1,69 @@
+# Builds the EPUB, the PDF and the web reading edition from text/ (build/build.py)
+# and publishes them with GitHub Pages at https://mkelc.github.io/hartmann-ethik-1926/
+#
+# One-time setup by the repository owner: Settings → Pages → Build and deployment →
+# Source: "GitHub Actions". After that every push to main that touches text/ or build/
+# republishes the site; "Run workflow" on the Actions tab does it by hand.
+name: Reading edition
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "text/**"
+      - "build/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pandoc, librsvg and LuaLaTeX
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends \
+            pandoc librsvg2-bin fonts-lmodern \
+            texlive-luatex texlive-latex-recommended texlive-latex-extra texlive-lang-german
+
+      - name: Get EPUBCheck
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/epubcheck.zip" \
+            https://github.com/w3c/epubcheck/releases/download/v5.2.1/epubcheck-5.2.1.zip
+          unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
+          echo "EPUBCHECK_JAR=$RUNNER_TEMP/epubcheck-5.2.1/epubcheck.jar" >> "$GITHUB_ENV"
+
+      - name: EPUB (validated)
+        run: python3 build/build.py --epub --check
+
+      - name: PDF
+        continue-on-error: true   # the site goes out without the PDF rather than not at all
+        run: python3 build/build.py --pdf
+
+      - name: Web edition with search
+        run: python3 build/build.py --html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/html
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

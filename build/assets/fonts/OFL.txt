@@ -1,5 +1,6 @@
 EB Garamond — Copyright 2010–2012 Georg Duffner (http://www.georgduffner.at)
 Files: EBGaramond12-Regular.otf, EBGaramond12-Italic.otf (unmodified, from the Debian/Ubuntu package fonts-ebgaramond 0.016).
+EBGaramond12-Regular.woff2, EBGaramond12-Italic.woff2: the same two fonts repackaged as WOFF2 for the web edition (fontTools); glyphs and tables unchanged.
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007

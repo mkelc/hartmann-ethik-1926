@@ -1,0 +1,170 @@
+/* Web reading edition (build/build.py --html). Loaded after edition.css, which it adapts
+   from e-reader pages to the browser: page frame, navigation, dark mode, pop-up notes. */
+
+:root {
+  --papier: #fbf8f1;
+  --tinte: #1f1c18;
+  --grau: #6f655b;
+  --linie: #ddd5c8;
+  --akzent: #8e2a1c;
+  --kopf: rgba(251, 248, 241, 0.94);
+  --markiert: #f3e3bf;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papier: #1c1b18;
+    --tinte: #e6e0d4;
+    --grau: #a2978a;
+    --linie: #3b3731;
+    --akzent: #e3907a;
+    --kopf: rgba(28, 27, 24, 0.94);
+    --markiert: #4a3d22;
+  }
+}
+
+html { background: var(--papier); color: var(--tinte); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; font-size: 1.1875rem; line-height: 1.55; background: var(--papier); color: var(--tinte); }
+@media (max-width: 600px) { body { font-size: 1.0625rem; } }
+main { display: block; max-width: 34em; margin: 0 auto; padding: 1.2em 1.25em 2.5em; }
+[id] { scroll-margin-top: 4rem; }
+a { color: inherit; }
+.start-text a:not(.knopf), .impressum a, .fuss a, .seite a, .fehlt a, .stand a {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em;
+  text-decoration-color: var(--grau);
+}
+.start-text a:not(.knopf):hover, .impressum a:hover, .fuss a:hover, .seite a:hover, .fehlt a:hover { color: var(--akzent); }
+::selection { background: var(--markiert); }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1em; top: 0.5em; z-index: 30; padding: 0.3em 0.7em; background: var(--papier); }
+
+/* header */
+.kopf {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between; gap: 0.8em;
+  padding: 0.45rem 1.25rem; font-size: 0.95rem; line-height: 1.3;
+  background: var(--kopf); border-bottom: 1px solid var(--linie);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  font-variant-numeric: lining-nums;
+}
+.marke { text-decoration: none; white-space: nowrap; font-variant: small-caps; letter-spacing: 0.1em; }
+.marke-titel { color: var(--akzent); }
+.werkzeuge { display: flex; align-items: center; gap: 1.1em; }
+.werkzeuge > a { text-decoration: none; }
+.werkzeuge > a:hover, .marke:hover .marke-autor { color: var(--akzent); }
+.seite-form { display: flex; align-items: center; gap: 0.3em; margin: 0; }
+.seite-form label { color: var(--grau); }
+.seite-form input, .seite-form button, .knopf {
+  font: inherit; color: var(--tinte); background: transparent;
+  border: 1px solid var(--linie); border-radius: 4px;
+}
+.seite-form input { width: 3.4em; padding: 0.1em 0.35em; }
+.seite-form button { padding: 0.1em 0.5em; cursor: pointer; }
+.seite-form button:hover { border-color: var(--akzent); color: var(--akzent); }
+@media (max-width: 480px) {
+  .kopf { padding: 0.45rem 0.9rem; }
+  .marke-autor { display: none; }
+  .werkzeuge { gap: 0.8em; }
+}
+
+/* previous / next */
+.blaettern {
+  max-width: 34em; margin: 0 auto; padding: 0.9em 1.25em 0;
+  display: flex; justify-content: space-between; gap: 1em;
+  font-size: 0.9rem; line-height: 1.3; font-variant-numeric: lining-nums;
+}
+.blaettern a { text-decoration: none; color: var(--grau); }
+.blaettern a:hover { color: var(--akzent); }
+.blaettern .weiter { margin-left: auto; text-align: right; }
+.blaettern-unten { padding: 0 1.25em 0.6em; }
+
+/* footer */
+.fuss {
+  max-width: 34em; margin: 1.5em auto 0; padding: 1.1em 1.25em 2.5em;
+  border-top: 1px solid var(--linie); font-size: 0.85rem; line-height: 1.45; color: var(--grau);
+}
+.fuss p { margin: 0; text-indent: 0; text-align: left; }
+
+/* the text: adapted from the e-reader styles */
+h1.teil { margin: 2.2em 0 1.8em; }
+h2.abschnitt { margin: 2.4em 0 1.5em; }
+h1.teil + .pbblock + h2.abschnitt, h1.teil + h2.abschnitt { margin-top: 1.5em; }
+.pb { color: var(--grau); cursor: pointer; }
+.pb:target, .pbblock:target .pb { color: var(--akzent); background: var(--markiert); border-radius: 2px; }
+a.footnote-ref, a.fn-nr { color: var(--akzent); }
+.fussnoten { border-top-color: var(--linie); }
+aside.fn:target { background: var(--markiert); }
+span.ed, div.ed, .inhalt-note, .toc .tp { color: var(--grau); }
+hr.schluss { border-top-color: var(--grau); }
+td.s-klammer-l, td.s-klammer-r { border-left-color: var(--grau); }
+hr.tb-linie { border-top-color: var(--tinte); }
+.titelblatt-1926 { margin: 2.5em 0 1em; }
+.tb-autor { margin-bottom: 5em; }
+.druckvermerk { margin: 5em 0 1em; }
+.impressum { font-size: 0.9em; margin-top: 1em; }
+.impressum p { text-indent: 0; }
+.toc a { text-decoration: none; }
+.toc a:hover { color: var(--akzent); text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* pop-up footnote */
+.fn-pop {
+  position: fixed; left: 50%; bottom: 0; z-index: 20;
+  transform: translateX(-50%);
+  box-sizing: border-box; width: min(36em, 100%); max-height: 50vh; overflow: auto;
+  padding: 0.8em 1.25em 1.2em; font-size: 0.92em; line-height: 1.5;
+  background: var(--papier); color: var(--tinte);
+  border: 1px solid var(--linie); border-bottom: 0; border-radius: 10px 10px 0 0;
+  box-shadow: 0 -6px 28px rgba(0, 0, 0, 0.22);
+}
+.fn-pop:focus { outline: none; }
+.fn-pop p { margin: 0 0 0.4em; text-indent: 0; text-align: left; }
+.fn-pop-kopf {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 0.35em; font-size: 0.85em; color: var(--grau); font-variant-numeric: lining-nums;
+}
+.fn-pop-kopf a { color: var(--grau); }
+.fn-pop-kopf button {
+  font: inherit; font-size: 1.5em; line-height: 1; padding: 0 0.15em;
+  color: var(--grau); background: none; border: 0; cursor: pointer;
+}
+
+/* start page */
+.start { max-width: 46em; }
+.start-raster { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr); gap: 2.2em; align-items: start; margin-top: 1.5em; }
+.umschlag { display: block; width: 100%; height: auto; box-shadow: 0 4px 22px rgba(0, 0, 0, 0.22); }
+.start-text .ts-autor { margin: 0.4em 0 0; text-align: left; }
+.start-text .ts-titel { margin: 0.1em 0 0.15em; text-align: left; font-size: 3.4em; }
+.start-text p { text-indent: 0; text-align: left; margin: 0 0 0.9em; }
+.start-text .ts-unter { font-style: italic; margin-bottom: 1.4em; }
+.knoepfe { display: flex; flex-wrap: wrap; gap: 0.6em; margin: 1.4em 0 1.2em; }
+.knopf { display: inline-block; padding: 0.35em 1em; text-decoration: none; font-variant-numeric: lining-nums; }
+.knopf:hover { border-color: var(--akzent); color: var(--akzent); }
+.knopf-haupt { background: var(--akzent); border-color: var(--akzent); color: var(--papier); }
+.knopf-haupt:hover { color: var(--papier); opacity: 0.9; }
+.stand { font-size: 0.85em; color: var(--grau); }
+@media (max-width: 640px) {
+  .start-raster { grid-template-columns: 1fr; gap: 1.4em; }
+  .umschlag { max-width: 11em; }
+}
+
+/* search and page jump */
+.suche h1, .seite h1, .fehlt h1 { font-weight: normal; font-size: 1.5em; text-align: left; margin: 1em 0 0.6em; }
+.suche p, .seite p, .fehlt p { text-indent: 0; text-align: left; }
+.suche .pagefind-ui {
+  --pagefind-ui-font: "EB Garamond", Garamond, "Times New Roman", serif;
+  --pagefind-ui-text: var(--tinte);
+  --pagefind-ui-background: var(--papier);
+  --pagefind-ui-border: var(--linie);
+  --pagefind-ui-tag: var(--linie);
+  --pagefind-ui-primary: var(--akzent);
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: 4px;
+  --pagefind-ui-scale: 0.9;
+}
+.suche .pagefind-ui mark { background: var(--markiert); color: inherit; }
+
+@media print {
+  .kopf, .blaettern, .fuss, .fn-pop, .skip { display: none; }
+  main { max-width: none; padding: 0; }
+}
