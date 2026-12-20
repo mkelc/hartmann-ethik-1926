@@ -128,3 +128,5 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 639 | `„von außen“ auf die Secle` (`c` for `e`, as p. 229; second `e` of the word, at the line end, open eye at 5×, the only such sort on the page; the OCR reads `Seele`) | `… auf die Seele zu.` | misprint |
 | p. 640 | `daß streng genommen die` / `Secle in sich selber` (`c` for `e`, as p. 229; second `e` of the word, at the line start, open eye at 4×, the only such sort on the page; the OCR reads the same) | `… die Seele in sich selber …` | misprint |
 | p. 648 | `und daß eigentiich irrationale Problemreste` (the `l` printed as a dotted short stem, checked at 8×; a wrong sort `i` or a broken `l`; the OCR reads the same) | `… und daß eigentlich irrationale Problemreste …` | misprint |
+| p. 655 | `Tatsache ist z. B,. daß niemand` (comma and full stop transposed, checked at 5×; the OCR reads `z. B. daß`) | `Tatsache ist z. B., daß niemand …` | misprint |
+| p. 656 | `oder die lex parʒimoniae naturae` (Antiqua; the `s` is a `з`-shaped wrong or damaged sort, checked at 4×; the OCR reads `parsimoniae`) | `… oder die [lex parsimoniae naturae]{.antiqua} der alten Physik.` | misprint |
