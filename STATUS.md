@@ -26,7 +26,7 @@
 - [x] Phase 2 — proofreading, blocks 00–30 (linear, front to back) — first pass done
       2026-12-20; the independent second QC pass is still open
 - [ ] Second pass — control of the Opus blocks 04–30, one round per block: method,
-      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11, QC 12, QC 13, QC 14, QC 15, QC 16, QC 17, QC 18, QC 19, QC 20, QC 21.
+      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11, QC 12, QC 13, QC 14, QC 15, QC 16, QC 17, QC 18, QC 19, QC 20, QC 21, QC 22.
 - [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB, web reading edition — **done
       2026-12-20** (`build/`, see `build/README.md`; published by
       `.github/workflows/pages.yml`); name index open
@@ -183,3 +183,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 51 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 19 (pp. 451–475, Opus at max effort, #80):** 9 733 words; 11 candidates from the scan and 8 from reading, all 19 looked up on the scan: one markup error — p. 454 Sperrdruck span one word short (`*an sich wertvoll*`), corrected; possible misprint `nun` for `nur` (p. 461) left as printed. Sample page 455 collated in full |
 | 52 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 20 (pp. 476–500, Opus at max effort, #81):** 9 612 words; 17 candidates from the scan and 5 from reading, all 22 looked up on the scan: two markup errors — pp. 496, 497 `in [abstracto]` with the preposition outside the Antiqua span, corrected (also p. 544, counted under QC 22). Sample page 482 collated in full |
 | 53 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 21 (pp. 501–525, Opus at max effort, #82):** 9 257 words; 32 candidates from the scan and 4 from reading, all 36 looked up on the scan: no error. Sample page 516 collated in full |
+| 54 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 22 (pp. 526–550, Opus at max effort, #83):** 9 285 words; 16 candidates from the scan and 4 from reading, all 20 looked up on the scan: one markup error — p. 544 `in [abstracto]`, already corrected in QC 20. Sample page 530 collated in full |
