@@ -100,7 +100,7 @@ accordingly (e.g. ÷4 for Max 20x).
 | 21 | 18 | 25 | eighth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; the session's worker process restarted once mid-block (no work lost) |
 | 22 | 19 | 25 | ninth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 23 | 20 | 25 | tenth of the ten rounds 14–23; see row 14 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
-| 24 | 21 | 25 | first of the rounds 24–33 (blocks 21–30) run back to back from 74 % of the total weekly allowance; end value to be read off by the maintainer | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
+| 24 | 21 | 25 | first of the rounds 24–33 (blocks 21–30, 246 pages) run back to back: 74 % → 90 % of the total weekly allowance = 16 points for all ten rounds, ≈ 1.6 per 25 pages | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 25 | 22 | 25 | second of the rounds 24–33; see row 24 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 26 | 23 | 25 | third of the rounds 24–33; see row 24 | Claude Opus 5.5 at **max** effort; context compacted once mid-block |
 | 27 | 24 | 25 | fourth of the rounds 24–33; see row 24 | Claude Opus 5.5 at **max** effort |
@@ -119,7 +119,7 @@ Measured after Round 13 (Claude Opus 5.5, max effort): ≈ 1.4 points of the *to
 
 Measured after Round 23 (same setup): ≈ 1.7 points per 25 pages, slightly more than after Round 13, since the method grew (per-line page report, glyph check for `c` printed for `e`, footnote variant). The 10 body blocks still open (21–30, pp. 501–746, 246 pages) would take ≈ 17 points at max effort, plus the title page and the contents of Block 00.
 
-After Round 33 the body text (pp. 1–746) is complete. Open in Phase 2: the title page and the contents (IX–XX) of Block 00, held back by the maintainer (#1).
+Measured after Round 33 (same setup): rounds 24–33 took 16 points of the total weekly allowance (74 % → 90 %, read off by the maintainer) for 246 pages, i.e. ≈ 1.6 points per 25 pages — slightly below the forecast of ≈ 17 points. With this the body text (pp. 1–746) is complete. Open in Phase 2: the title page and the contents (IX–XX) of Block 00, held back by the maintainer (#1).
 
 Round log (from Round 7 on, each entry names the model; commits carry a `Model:` trailer so a later QC pass can pick out each model's work — rounds 3–6 were done by Claude Fable 5.2, rounds 7 ff. by Claude Opus 5.5 until stated otherwise. Reasoning effort: rounds 7–8 ran on Opus at **medium** effort (their commits ffe4471, c7e59d9 and beeba21 carry no `Effort:` trailer); from Round 9 on Opus runs at **max** effort and every commit carries an `Effort:` trailer next to `Model:`):
 
