@@ -87,12 +87,12 @@ errors to watch for during proofreading:
 | Line-order glitches around dashes | — | restore sentence order from scan |
 | Words run together in gesperrt passages | `Worandennleben` | `Woran denn leben` |
 | `tz` read as `h`/`g`/`b`/`ß`, often yielding a *valid* word | `ersehen`, `einsehen`, `ansehen`, `Gegensäge`, `plöglich`, `Gesebeserkenntnis`, `Schäße` | `ersetzen`, `einsetzen`, `ansetzen`, `Gegensätze`, `plötzlich`, `Gesetzeserkenntnis`, `Schätze` |
-| `ſ`/`f` confusion yielding a *valid* word (check the sense, then the crossbar) | `ausgehen`, `Aussehen`, `reist`, `herauslangen`, `ausgelesen` | `aufgehen`, `Aufsehen`, `reift`, `herauflangen`, `aufgelesen` |
+| `ſ`/`f` confusion yielding a *valid* word (check the sense, then the crossbar) | `ausgehen`, `Aussehen`, `reist`, `herauslangen`, `ausgelesen`, `wirst`, `auszuwerfen` | `aufgehen`, `Aufsehen`, `reift`, `herauflangen`, `aufgelesen`, `wirft`, `aufzuwerfen` |
 | `ck` read as `ď`/`c`/`ct`, `k` as `f` | `zurüď`, `Ausdruď`, `erwect`, `Zwede`, `Wellenfreisen` | `zurück`, `Ausdruck`, `erweckt`, `Zwecke`, `Wellenkreisen` |
 | `k` read as `l`, yielding a *valid* word | `Altprobleme` | `Aktprobleme` |
 | `tz` read as `ß`/`v`/`nt`/`g`/`y` (further forms; `g` and `h` again yield *valid* words) | `nüßen`, `schäßen`, `Durchsevens`, `Gesent`, `Verlegung`, `sehen`, `übersehen`, `Vorausseyung` | `nützen`, `schätzen`, `Durchsetzens`, `Gesetzt`, `Verletzung`, `setzen`, `übersetzen`, `Voraussetzung` |
 | `I` read as `F`; Latin letters replaced by look-alike Cyrillic; Greek letters replaced by look-alike Latin `o`, `v`, `a`, `s` (whole Greek words too); conversely, short Fraktur words standing next to Greek read as Greek | `Fhre`, `Frrwege`, `Кар.`, `voῦs`, `εὔλoγoν`, `nanía`, `Ev`; `αυς`, `Δαβ`, `απ.` | `Ihre`, `Irrwege`, `Kap.`, `νοῦς`, `εὔλογον`, `κακία`, `ἕν`; `aus`, `Das`, `an.` |
-| Misprints of the print silently normalised by the OCR, so that the word diff against `ocr/` shows nothing | `Aristoteles`, `Ansaz`, heading letter `c)` where the print has `Atistoteles` (p. 408), `Ausatz` (p. 443), `o)` (p. 459) | transcribe the corrected word but log the misprint in `CORRECTIONS.md`; read every word on the image, not in the OCR |
+| Misprints of the print silently normalised by the OCR, so that the word diff against `ocr/` shows nothing | `Aristoteles`, `Ansaz`, heading letter `c)`, `Vertragsverhältnisses`, `Partei` where the print has `Atistoteles` (p. 408), `Ausatz` (p. 443), `o)` (p. 459), `Vertragsverhältnlsses` (p. 505), `Partci` (p. 525) | transcribe the corrected word but log the misprint in `CORRECTIONS.md`; read every word on the image, not in the OCR |
 | Pencil marks and specks of the library copy read as characters | `✓ aktuell`, `Phänomene \| und`, `séelischen`, `lUrsprünge` | delete; check the word on the image |
 | Capital misreads: `I`→`J`/`H`, `Z`→`S`, `V`→`B`, `H`→`Q`; rarer: `K`→`H`, `T`→`L` (also in headings), `Z`→digit `3`, `O`→`D` (so far only in `a. a. O.`, regularly in footnotes), `Q`→`D`, `W`→`V` | `Jhr`, `Heenträger`, `Swede`, `Bgl`, `Qartmann`, `Hausalnexus`, `Leleologische`, `3wede`, `a. a. D.`, `Duintessenzen`, `Vertrichtung` | `Ihr`, `Ideenträger`, `Zwecke`, `Vgl.`, `Hartmann`, `Kausalnexus`, `Teleologische`, `Zwecke`, `a. a. O.`, `Quintessenzen`, `Wertrichtung` |
 | Lowercase `v` read as `b` | `bor`, `unbertauschbar` | `vor`, `unvertauschbar` |
@@ -102,6 +102,7 @@ errors to watch for during proofreading:
 | Quotation marks: opening `„` lost or read as `,,`; closing mark detached | `ihre geltenden Wahrheiten"`, `,,Lehre "` | `„geltenden Wahrheiten“`, `„Lehre“` |
 | Footnote markers fused with the word or lost; footnote text run into the body | `zustande1)`, `wird²)` | `zustande[^p49n1]`, footnote text after the paragraph |
 | Antiqua not distinguished from Fraktur | `a priori`, `posterius`, `cf.` | `[a priori]{.antiqua}` etc. — check every Latin word on the image |
+| Labels and caption of a figure read into the body text, even into the middle of a word divided at the line end | `Syn- (ὑπερβ.) Fig. 3. these`, `ἀρετή A B … L B κακία (ἔλλ.)` (p. 519) | delete; describe the figure in an `{ed.: …}` note after the sentence that refers to it (form of figures: issue #49) |
 | Superscript edition numbers fused with the title or dropped | `Metaphysik der Erkenntnis2 1925`, `Metaphysik der Erkenntnis S. 257` | `Metaphysik der Erkenntnis² 1925`, `… Erkenntnis² S. 257` — check the footnote on the image |
 
 ## 6. File layout

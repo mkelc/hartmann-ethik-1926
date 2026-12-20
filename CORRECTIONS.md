@@ -102,3 +102,5 @@ differences from it. An entry missing here while the text deviates is a bug.
 | p. 459 | heading letter `o) „Eine unnützliche Tugend“.` (as pp. 76, 434; closed counter, right-hand stroke 4 px; the sequence is a, b, c; the OCR reads `c)`) | `c) „Eine unnützliche Tugend“.` | misprint |
 | p. 479 | `Aber das ändert prinpiziell nichts am Charakter des Seinsollens` (in Sperrdruck; `p` and `z` exchanged, checked at 5×; the OCR reads the same) | `Aber das ändert prinzipiell nichts …` | misprint |
 | p. 489 | `der schöpferischen Kraft von Mensch zu Mesch, bleibt dabei unberührt` (no `n` in the second word, checked at 4×; the OCR reads the same) | `… von Mensch zu Mensch, …` | misprint |
+| p. 505 | `als etwa auf der Stufe des bloßen Vertragsverhältnlsses, auf der diese Werte zuerst auftauchen` (an `l` with full ascender and no dot where the `i` should be, checked at 7×; the OCR reads `Vertragsverhältnisses`) | `… des bloßen Vertragsverhältnisses, …` | misprint |
+| p. 525 | `mit einer Person, einer Partci, einem Prinzip` (`c` for `e`, as p. 229; open eye at 4×, unlike the `e` of `einer` and `einem` beside it; the OCR reads `Partei`) | `… einer Partei, …` | misprint |
