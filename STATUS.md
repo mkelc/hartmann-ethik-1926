@@ -26,7 +26,7 @@
 - [x] Phase 2 — proofreading, blocks 00–30 (linear, front to back) — first pass done
       2026-12-20; the independent second QC pass is still open
 - [ ] Second pass — control of the Opus blocks 04–30, one round per block: method,
-      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10.
+      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11.
 - [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB, web reading edition — **done
       2026-12-20** (`build/`, see `build/README.md`; published by
       `.github/workflows/pages.yml`); name index open
@@ -172,3 +172,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 40 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 08 (pp. 176–200, Opus at max effort, #69):** 9 241 words; 21 candidates from the scan and 2 from reading, all 23 looked up on the scan: no wrong word. One markup error corrected: p. 184, the Sperrdruck of `In einer durchgehend teleologisch determinierten Welt …` begins with `In`. Sample page 192 collated in full: no error |
 | 41 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 09 (pp. 201–225, Opus at max effort, #70):** 9 381 words; 19 candidates from the scan and 2 from reading, all 21 looked up on the scan: no error. Sample page 214 collated in full: no error. No change to `text/` |
 | 42 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 10 (pp. 226–250, Opus at max effort, #71):** 9 147 words; 15 candidates from the scan and 2 from reading, all 17 looked up on the scan: no error. Sample page 236 collated in full: no error. `qc_scan.py` no longer reports brackets or quotation marks that merely run across a page break. No change to `text/` |
+| 43 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 11 (pp. 251–275, Opus at max effort, #72):** 9 236 words; 14 candidates from the scan, none from reading, all looked up on the scan: no error. Sample page 257 collated in full: no error. No change to `text/` |

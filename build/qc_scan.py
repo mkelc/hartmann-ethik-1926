@@ -62,7 +62,7 @@ CONFUSIONS = [
 # ------------------------------------------------------------------ text ----
 def strip_markup(s: str) -> str:
     s = re.sub(r"<!--.*?-->", " ", s, flags=re.S)
-    s = re.sub(r"\[\^p\w+\](?!:)", " ", s)            # footnote references
+    s = re.sub(r"\[\^p\w+\]", " ", s)                 # footnote references
     s = re.sub(r"\{ed\.:[^}]*\}", " ", s)             # editorial notes
     s = re.sub(r"\]\{\.[a-z]+\}", "", s)              # close of [..]{.antiqua}
     s = re.sub(r"\{[#.][^}]*\}", " ", s)
