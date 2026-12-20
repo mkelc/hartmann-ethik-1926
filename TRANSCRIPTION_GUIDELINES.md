@@ -88,7 +88,7 @@ errors to watch for during proofreading:
 | Words run together in gesperrt passages | `Worandennleben` | `Woran denn leben` |
 | `tz` read as `h`/`g`/`b`/`ß`, often yielding a *valid* word | `ersehen`, `einsehen`, `ansehen`, `Aussehen` (p. 576; the same string stands for `Aufsehen` in the `ſ`/`f` row), `Gegensäge`, `plöglich`, `Gesebeserkenntnis`, `Schäße` | `ersetzen`, `einsetzen`, `ansetzen`, `Aussetzen`, `Gegensätze`, `plötzlich`, `Gesetzeserkenntnis`, `Schätze` |
 | `ſ`/`f` confusion yielding a *valid* word (check the sense, then the crossbar) | `ausgehen`, `Aussehen`, `reist`, `herauslangen`, `ausgelesen`, `wirst`, `auszuwerfen`, `Ausstellung`, `aushalten`, `aus Kosten` | `aufgehen`, `Aufsehen`, `reift`, `herauflangen`, `aufgelesen`, `wirft`, `aufzuwerfen`, `Aufstellung`, `aufhalten`, `auf Kosten` |
-| `ck` read as `ď`/`c`/`ct`, `k` as `f` | `zurüď`, `Ausdruď`, `erwect`, `Zwede`, `Wellenfreisen` | `zurück`, `Ausdruck`, `erweckt`, `Zwecke`, `Wellenkreisen` |
+| `ck` read as `ď`/`c`/`ct`/`t`, `k` as `f` (then sometimes yielding a *valid* word) | `zurüď`, `Ausdruď`, `erwect`, `Zwede`, `natten` (p. 621), `Wellenfreisen`, `fein` (p. 619) | `zurück`, `Ausdruck`, `erweckt`, `Zwecke`, `nackten`, `Wellenkreisen`, `kein` |
 | `k` read as `l` (yielding a *valid* word) or as `t` | `Altprobleme`, `Stalen` | `Aktprobleme`, `Skalen` |
 | `n` read as `r`, yielding a *valid* word | `nurmehr` (p. 554) | `nunmehr` |
 | `tz` read as `ß`/`v`/`nt`/`g`/`y` (further forms; `g` and `h` again yield *valid* words) | `nüßen`, `schäßen`, `Durchsevens`, `Gesent`, `Verlegung`, `sehen`, `übersehen`, `Vorausseyung` | `nützen`, `schätzen`, `Durchsetzens`, `Gesetzt`, `Verletzung`, `setzen`, `übersetzen`, `Voraussetzung` |
@@ -104,7 +104,7 @@ errors to watch for during proofreading:
 | Footnote markers fused with the word or lost; footnote text run into the body | `zustande1)`, `wird²)` | `zustande[^p49n1]`, footnote text after the paragraph |
 | Antiqua not distinguished from Fraktur | `a priori`, `posterius`, `cf.` | `[a priori]{.antiqua}` etc. — check every Latin word on the image |
 | Labels and caption of a figure read into the body text, even into the middle of a word divided at the line end | `Syn- (ὑπερβ.) Fig. 3. these`, `ἀρετή A B … L B κακία (ἔλλ.)` (p. 519) | delete; describe the figure in an `{ed.: …}` note after the sentence that refers to it (form of figures: issue #49) |
-| Superscript edition numbers fused with the title or dropped | `Metaphysik der Erkenntnis2 1925`, `Metaphysik der Erkenntnis S. 257` | `Metaphysik der Erkenntnis² 1925`, `… Erkenntnis² S. 257` — check the footnote on the image |
+| Superscript edition numbers fused with the title or dropped; likewise other superscripts (exponents, ordinal endings) | `Metaphysik der Erkenntnis2 1925`, `Metaphysik der Erkenntnis S. 257`, `1010` (p. 622), `n + 1tes` (p. 622) | `Metaphysik der Erkenntnis² 1925`, `… Erkenntnis² S. 257`, `10¹⁰`, `[n]{.antiqua} + 1^tes^` — check the footnote or line on the image |
 
 ## 6. File layout
 
