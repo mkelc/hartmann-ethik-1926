@@ -26,7 +26,7 @@
 - [x] Phase 2 — proofreading, blocks 00–30 (linear, front to back) — first pass done
       2026-12-20; the independent second QC pass is still open
 - [ ] Second pass — control of the Opus blocks 04–30, one round per block: method,
-      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11, QC 12, QC 13, QC 14, QC 15, QC 16, QC 17.
+      tickets and result table in #64 (QC tickets #65–#91). Done: QC 04, QC 05, QC 06, QC 07, QC 08, QC 09, QC 10, QC 11, QC 12, QC 13, QC 14, QC 15, QC 16, QC 17, QC 18.
 - [ ] Phase 3 — typesetting: linked TOC, PDF, EPUB, web reading edition — **done
       2026-12-20** (`build/`, see `build/README.md`; published by
       `.github/workflows/pages.yml`); name index open
@@ -179,3 +179,4 @@ Round log (from Round 7 on, each entry names the model; commits carry a `Model:`
 | 47 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 15 (pp. 351–375, Opus at max effort, #76):** 9 730 words; 26 candidates from the scan and 7 from reading, all 33 looked up on the scan: no error. Sample page 352 collated in full |
 | 48 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 16 (pp. 376–400, Opus at max effort, #77):** 9 621 words; 11 candidates from the scan and 2 from reading, all 13 looked up on the scan: no error in this block; cross-block: 24 chapter references (pp. 92–340 and 734–745) lacked the Antiqua span on their section letters — all checked on the scan and marked; the scan script now reports them. Sample page 385 collated in full |
 | 49 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 17 (pp. 401–425, Opus at max effort, #78):** 9 733 words; 29 candidates from the scan and 4 from reading, all 33 looked up on the scan: no error. Sample page 409 collated in full |
+| 50 | 2026-12-20 | **Model: Claude Fable 5.2.** **QC 18 (pp. 426–450, Opus at max effort, #79):** 9 629 words; 28 candidates from the scan and 4 from reading, all 32 looked up on the scan: no error. Sample page 432 collated in full |
