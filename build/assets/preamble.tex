@@ -1,0 +1,140 @@
+% Preamble of the PDF edition; build/build.py fills in the @@…@@ fields. LuaLaTeX.
+\documentclass[
+  fontsize=11pt, twoside=true, open=right, paper=155mm:235mm,
+  headings=optiontoheadandtoc, footnotes=multiple, parskip=false,
+  numbers=noendperiod
+]{scrbook}
+\usepackage[paperwidth=155mm,paperheight=235mm,inner=17mm,outer=30mm,top=22mm,
+  bottom=30mm,headsep=7mm,footskip=11mm,marginparwidth=16mm,marginparsep=4mm]{geometry}
+\usepackage[english,german]{babel}   % "german" = traditional orthography (1901 patterns)
+\usepackage{fontspec}
+\setmainfont{EBGaramond12}[
+  Path=@@FONTDIR@@/, Extension=.otf,
+  UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-Regular, BoldItalicFont=*-Italic,
+  Numbers=OldStyle, Ligatures=Common]
+\newfontfamily\liningfigures{EBGaramond12}[
+  Path=@@FONTDIR@@/, Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
+  Numbers=Lining]
+\linespread{1.06}
+\usepackage[protrusion=true,expansion=true,tracking=true]{microtype}
+\SetTracking{encoding=*}{0}
+\usepackage{xcolor}
+\definecolor{pbgray}{gray}{0.55}
+\definecolor{edgray}{gray}{0.30}
+\definecolor{titelrot}{HTML}{8E2A1C}
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\usepackage{scrlayer-scrpage}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=2em}
+\usepackage[unicode,hidelinks,bookmarksopen=true,bookmarksopenlevel=0,linktoc=all,
+  pdfpagelabels=true,pdfdisplaydoctitle=true,pdflang=de-DE]{hyperref}
+\urlstyle{same}
+\usepackage{bookmark}
+\hypersetup{
+  pdftitle={Nicolai Hartmann: Ethik},
+  pdfauthor={Nicolai Hartmann},
+  pdfsubject={Freie, KI-gestützte Edition nach der Erstausgabe Berlin und Leipzig 1926 (@@DATUM@@)},
+  pdfkeywords={Nicolai Hartmann, Ethik, Wertethik, Philosophie, 1926},
+  pdfcreator={build/build.py, LuaLaTeX}}
+
+% ---- text conventions -------------------------------------------------------
+\newcommand{\sperr}[1]{\textls[100]{#1}}              % Sperrdruck
+\directlua{dofile("actualtext.lua")}                  % keeps spaced words searchable
+\DeclareRobustCommand{\antiqua}[1]{\textit{#1}}        % Antiqua passages
+\pdfstringdefDisableCommands{\def\antiqua#1{#1}\def\sperr#1{#1}\def\textls[#1]#2{#2}}
+\newcommand{\pbnum}[1]{{\normalfont\footnotesize\liningfigures\color{pbgray}#1}}
+\newcommand{\pbmark}[1]{\marginpar[\raggedleft\pbnum{#1}]{\raggedright\pbnum{#1}}}
+% page break of the 1926 print inside a paragraph: a thin bar, the page number in the margin
+\newcommand{\pb}[1]{\unskip\nobreak\hspace{.22em}{\color{pbgray}\vrule height .72em depth .14em width .35pt}%
+  \pbmark{#1}\hspace{.22em plus .1em}\ignorespaces}
+\newcommand{\pbm}[1]{\pbmark{#1}}                     % page break at the start of a paragraph
+\newcommand{\pbmblock}[1]{\pbmark{#1}}
+\newcommand{\asterism}{\par\vspace{.8\baselineskip}%
+  {\centering\large*\quad*\par\vspace{-.4\baselineskip}*\par}\vspace{.8\baselineskip}\noindent}
+\newcommand{\EdNote}[1]{\par\vspace{.5\baselineskip}%
+  {\footnotesize\color{edgray}\noindent\foreignlanguage{english}{[\textit{Ed.:} #1]}\par}\vspace{.5\baselineskip}}
+\newcommand{\EdInline}[1]{{\footnotesize\color{edgray}\foreignlanguage{english}{[\textit{Ed.:}~#1]}}}
+\newcommand{\Schlussstrich}{\par\vspace{2.5\baselineskip}{\centering\rule{.22\textwidth}{.4pt}\par}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\deffootnote[1.4em]{1.4em}{1em}{\makebox[1.4em][l]{\thefootnotemark}}
+\setfootnoterule{3em}
+\renewcommand*{\raggedsection}{\centering}
+\renewcommand*{\raggedpart}{\centering}
+\setcounter{secnumdepth}{\partnumdepth}\addtocounter{secnumdepth}{-1}
+\setcounter{tocdepth}{\subsectiontocdepth}
+\setkomafont{disposition}{\normalfont}
+\setkomafont{part}{\LARGE}
+\setkomafont{chapter}{\Large}
+\setkomafont{section}{\large}
+\setkomafont{subsection}{\normalsize\itshape}
+\RedeclareSectionCommand[beforeskip=2.6\baselineskip, afterskip=2.2\baselineskip]{chapter}
+\RedeclareSectionCommand[beforeskip=-2.2\baselineskip plus -.6\baselineskip minus -.2\baselineskip,
+  afterskip=1.3\baselineskip plus .2\baselineskip]{section}
+\RedeclareSectionCommand[beforeskip=-1.5\baselineskip plus -.4\baselineskip minus -.2\baselineskip,
+  afterskip=.7\baselineskip plus .1\baselineskip]{subsection}
+
+% ---- headings of the edition --------------------------------------------------
+% \Teil{id}{nr}{titel}{zusatz}{tocentry}
+\newcommand{\Teil}[5]{\part[tocentry={#5}]{{\large\textls[160]{\textsc{#2}}}\\[2.4em]#3\\[.8em]{\Large #4}}}
+% \Abschnitt{id}{nr}{titel}{tocentry}
+\newcommand{\Abschnitt}[4]{\chapter[tocentry={#4},head={#4}]{{\normalsize\textls[120]{\textsc{#2}}}\\[1.2ex]#3}}
+% \Kapitel{id}{nr}{titel}{tocentry}{head}
+\newcommand{\Kapitel}[5]{\setcounter{footnote}{0}%
+  \section[tocentry={#4},head={#5}]{{\normalsize\textls[100]{\textsc{#2}}}\\[.8ex]#3}}
+% \EinlAbschnitt{id}{nr}{titel}{tocentry}
+\newcommand{\EinlAbschnitt}[4]{\setcounter{footnote}{0}\section[tocentry={#4},head={#4}]{#2 #3}}
+% \Unterabschnitt{id}{titel}{tocentry}
+\newcommand{\Unterabschnitt}[3]{\subsection[tocentry={#3},head={#3}]{#2}}
+% \Hauptstueck{id}{titel}{tocentry}: Vorwort, Einleitung
+\newcommand{\Hauptstueck}[3]{\chapter[tocentry={#3},head={#3}]{\textls[60]{#2}}}
+
+% ---- table of contents -----------------------------------------------------------
+\renewcaptionname{german}{\contentsname}{Inhalt}
+\RedeclareSectionCommand[tocbeforeskip=1.6em plus 2pt, tocentryformat=\large,
+  tocpagenumberformat=\normalfont, tocindent=0pt, tocnumwidth=0pt]{part}
+\RedeclareSectionCommand[tocbeforeskip=.9em plus 1pt, tocentryformat=\normalfont,
+  tocpagenumberformat=\normalfont, tocindent=0pt, tocnumwidth=0pt,
+  toclinefill=\TOCLineLeaderFill]{chapter}
+\RedeclareSectionCommand[tocbeforeskip=.25em, tocindent=1.2em, tocnumwidth=0pt,
+  tocentryformat=\normalfont, toclinefill=\TOCLineLeaderFill]{section}
+\RedeclareSectionCommand[tocbeforeskip=0pt, tocindent=2.6em, tocnumwidth=0pt,
+  tocentryformat=\small, tocpagenumberformat=\small, toclinefill=\TOCLineLeaderFill]{subsection}
+\newcommand{\Inhaltsverzeichnis}{\cleardoublepage\tableofcontents}
+
+% ---- running heads ------------------------------------------------------------------
+\pagestyle{scrheadings}
+\clearpairofpagestyles
+\automark[section]{chapter}
+\ohead{\pagemark}
+\chead{\headmark}
+\cfoot[\pagemark]{}
+\setkomafont{pageheadfoot}{\footnotesize}
+\setkomafont{pagenumber}{\footnotesize\liningfigures}
+\renewcommand*{\chapterpagestyle}{plain.scrheadings}
+\renewcommand*{\partpagestyle}{empty}
+
+% ---- the 1926 title page and its verso -----------------------------------------------
+\newcommand{\TitelblattOriginal}[6]{\cleardoublepage\thispagestyle{empty}%
+  \begin{center}\vspace*{16mm}%
+  {\fontsize{36}{40}\selectfont\pbmark{#1}\textls[260]{#2}\par}\vspace{17mm}%
+  {\large #3\par}\vspace{6mm}{\LARGE #4\par}\vfill
+  {\large\liningfigures\textls[420]{#5}\par}\vspace{2.5mm}\rule{\textwidth}{.9pt}\par\vspace{2.5mm}%
+  {\normalsize #6\par}\vspace*{6mm}\end{center}\clearpage}
+\newcommand{\Druckvermerk}[2]{\thispagestyle{empty}\null\vfill
+  {\centering\small\pbmark{#1}#2\par}\vspace*{8mm}\clearpage}
+
+\widowpenalty=4000 \clubpenalty=4000
+\tolerance=600
+\emergencystretch=2em
+\hfuzz=1.2pt  % a few fully letter-spaced lines exceed the measure by at most 1pt; not visible
+
+% brace schemata of the print (pp. 498, 513)
+\newlength\SchemaBraceWd
+\newenvironment{Schema}{\par\smallskip\begingroup\setlength{\parindent}{0pt}\leftskip=1.5em\relax}{\par\endgroup\smallskip}
+\newcommand\SchemaRechts[2]{$\left.\begin{tabular}{@{}l@{}}#1\end{tabular}\right\}$\enspace #2\par}
+\newcommand\SchemaZeilen[1]{\begin{tabular}{@{}l@{}}#1\end{tabular}\par}
+\newcommand\SchemaLinks[1]{$\left\{\begin{tabular}{@{}l@{}}#1\end{tabular}\right.$}
+\newcommand\SchemaOhne[1]{\settowidth\SchemaBraceWd{$\left\{\vphantom{\begin{tabular}{@{}l@{}}x\\x\end{tabular}}\right.$}%
+  \hspace*{\dimexpr\SchemaBraceWd-\nulldelimiterspace\relax}#1}

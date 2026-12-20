@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Title page of the edition (design: Claude Design canvas "Hartmann, Ethik — Titelblatt der Edition", 2026-12-20).
+     Page 155 × 235 mm; 1 unit = 1 CSS px at 96 dpi. Fonts: EB Garamond 12 (build/assets/fonts). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="235mm" viewBox="0 0 586 888">
+  <title>Nicolai Hartmann: Ethik. Nach der Erstausgabe Berlin und Leipzig 1926. Freie, KI-gestützte Edition 2026</title>
+  <g font-family="EB Garamond 12, EB Garamond, serif" fill="#1C1A17" text-anchor="middle">
+    <text x="295.4" y="118" font-size="15" letter-spacing="4.8">NICOLAI HARTMANN</text>
+    <rect x="273" y="157.5" width="40" height="1" fill="#8E2A1C"/>
+    <text x="296.4" y="250" font-size="84" letter-spacing="6.72" fill="#8E2A1C">Ethik</text>
+    <rect x="273" y="307.5" width="40" height="1" fill="#8E2A1C"/>
+    <text x="293" y="350" font-size="17" font-style="italic">Nach der Erstausgabe</text>
+    <text x="293" y="376" font-size="17" font-style="italic">Berlin und Leipzig 1926</text>
+    <text x="294.4" y="786" font-size="12" letter-spacing="2.88">FREIE, KI-GESTÜTZTE EDITION</text>
+    <text x="294" y="810" font-size="14" letter-spacing="1.96">2026</text>
+  </g>
+</svg>

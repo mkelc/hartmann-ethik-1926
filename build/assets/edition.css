@@ -1,0 +1,122 @@
+/* EPUB stylesheet of the edition (build/build.py). Sperrdruck = letter spacing, Antiqua = italic. */
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: normal;
+  src: url(../fonts/EBGaramond12-Regular.otf); }
+@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: normal;
+  src: url(../fonts/EBGaramond12-Italic.otf); }
+
+body {
+  font-family: "EB Garamond", Garamond, "Times New Roman", serif;
+  line-height: 1.45;
+  margin: 0 3%;
+  widows: 2; orphans: 2;
+  -webkit-hyphens: auto; -epub-hyphens: auto; adobe-hyphenate: auto; hyphens: auto;
+  font-variant-numeric: oldstyle-nums;
+}
+p { margin: 0; text-indent: 1.3em; text-align: justify; }
+h1 + p, h2 + p, h3 + p, h4 + p, .pbblock + p, .asterism + p, .ed + p,
+blockquote p, li p, aside p, .impressum p { text-indent: 0; }
+
+/* Sperrdruck and Antiqua */
+em { font-style: normal; letter-spacing: 0.1em; }
+.antiqua { font-style: italic; }
+em .antiqua { letter-spacing: 0.06em; }
+
+/* pages of the 1926 print */
+.pb {
+  font-size: 0.62em; color: #857868; font-style: normal; letter-spacing: 0;
+  font-variant-numeric: lining-nums; white-space: nowrap; text-indent: 0;
+  -webkit-hyphens: none; -epub-hyphens: none; hyphens: none;
+}
+.pbblock { text-align: right; margin: 0.3em 0 0; line-height: 1; text-indent: 0; }
+
+/* headings */
+h1, h2, h3, h4 {
+  font-weight: normal; text-align: center; line-height: 1.25;
+  -webkit-hyphens: manual; -epub-hyphens: manual; hyphens: manual;
+  page-break-after: avoid; break-after: avoid;
+}
+.nr, .titel, .zusatz { display: block; }
+h1.teil { margin: 28% 0 18%; font-size: 1.45em; page-break-before: always; break-before: page; }
+h1.teil .nr { font-size: 0.62em; font-variant: small-caps; letter-spacing: 0.2em; margin-bottom: 1.4em; }
+h1.teil .zusatz { font-size: 0.72em; margin-top: 0.5em; }
+h1.vorwort, h1.einleitung { margin: 2.5em 0 1.6em; font-size: 1.5em; letter-spacing: 0.04em; }
+h2.abschnitt { margin: 2.6em 0 1.6em; font-size: 1.3em; page-break-before: always; break-before: page; }
+h1.teil + .pbblock + h2.abschnitt, h1.teil + h2.abschnitt { page-break-before: auto; break-before: auto; }
+h2.abschnitt .nr { font-size: 0.66em; font-variant: small-caps; letter-spacing: 0.16em; margin-bottom: 0.5em; }
+h2.einl { margin: 2em 0 0.9em; font-size: 1.1em; }
+h2.einl .nr, h2.einl .titel { display: inline; }
+h3.kapitel { margin: 2.4em 0 1.2em; font-size: 1.15em; }
+h3.kapitel .nr { font-size: 0.74em; font-variant: small-caps; letter-spacing: 0.14em; margin-bottom: 0.35em; }
+h4.ua { margin: 1.6em 0 0.7em; font-size: 1em; font-style: italic; }
+
+/* blocks */
+blockquote { margin: 0.8em 1.6em; }
+ol, ul { margin: 0.6em 0 0.6em 1.8em; padding: 0; }
+li { text-align: justify; margin: 0.15em 0; }
+.asterism { margin: 1.1em 0; text-align: center; line-height: 1; text-indent: 0; }
+.asterism span { display: inline-block; }
+hr.schluss { width: 22%; margin: 2.5em auto 1em; border: 0; border-top: 1px solid #555; }
+div.ed { margin: 0.8em 0; font-size: 0.85em; color: #4d4740; }
+div.ed p { text-indent: 0; text-align: left; }
+span.ed { font-size: 0.85em; color: #4d4740; }
+.ed-label { font-style: italic; }
+sup { line-height: 0; }
+
+/* brace schemata (pp. 498, 513): the braces of the print become rules */
+table.schema { margin: 0.6em 0 0.6em 1.6em; border-collapse: separate; border-spacing: 0 0.12em; }
+table.schema td { padding: 0 0.4em 0 0; vertical-align: middle; text-align: left; text-indent: 0; }
+td.s-gruppe { text-align: right; padding-right: 0.45em; }
+td.s-klammer-l, td.s-leer { width: 0.5em; padding: 0; }
+td.s-klammer-l { border-left: 1px solid #555; }
+td.s-klammer-r { border-left: 1px solid #555; padding-left: 0.6em; white-space: nowrap; }
+
+/* footnotes */
+a { color: inherit; text-decoration: none; }
+a.footnote-ref { color: #8E2A1C; }
+a.footnote-ref sup { font-size: 0.68em; vertical-align: super; font-variant-numeric: lining-nums; }
+.fussnoten { margin-top: 2.2em; padding-top: 0.6em; border-top: 1px solid #b8afa5; font-size: 0.88em; }
+aside.fn { margin: 0 0 0.5em; }
+aside.fn p { text-indent: 0; margin: 0 0 0.3em; }
+a.fn-nr { color: #8E2A1C; font-variant-numeric: lining-nums; }
+
+/* cover and title pages */
+body.cover-page { margin: 0; padding: 0; text-align: center; }
+.cover { margin: 0; padding: 0; text-align: center; }
+.cover img { max-width: 100%; max-height: 100%; height: auto; }
+.titelseite { text-align: center; margin-top: 18%; }
+.titelseite p { text-indent: 0; text-align: center; }
+.ts-autor { font-variant: small-caps; letter-spacing: 0.3em; font-size: 0.95em; }
+.ts-titel { margin: 0; font-size: 3.4em; letter-spacing: 0.08em; color: #8E2A1C; font-weight: normal; }
+hr.ts-linie { width: 2.6em; margin: 1.6em auto; border: 0; border-top: 1px solid #8E2A1C; }
+.ts-unter { font-style: italic; line-height: 1.6; }
+.ts-edition { margin-top: 38%; font-variant: small-caps; letter-spacing: 0.22em; font-size: 0.8em; }
+.ts-jahr { letter-spacing: 0.12em; font-size: 0.85em; margin-top: 0.4em; }
+.impressum { font-size: 0.85em; margin-top: 8%; }
+.impressum p { margin: 0 0 0.75em; text-align: left; }
+.smallcaps { font-variant: small-caps; letter-spacing: 0.05em; }
+.titelblatt-1926 { text-align: center; margin-top: 12%; }
+.titelblatt-1926 p { text-indent: 0; text-align: center; }
+.tb-titel { font-size: 2.6em; letter-spacing: 0.35em; margin-bottom: 1.2em; }
+.tb-von { margin-bottom: 0.4em; }
+.tb-autor { font-size: 1.5em; margin-bottom: 9em; }
+.tb-jahr { letter-spacing: 0.5em; font-variant-numeric: lining-nums; }
+hr.tb-linie { margin: 0.4em 0; border: 0; border-top: 2px solid #222; }
+.druckvermerk { text-indent: 0; text-align: center; margin-top: 70%; font-size: 0.85em; }
+
+/* visible table of contents */
+.inhalt h1 { font-size: 1.5em; margin: 2em 0 0.6em; letter-spacing: 0.04em; }
+.inhalt-note { text-indent: 0; text-align: center; font-size: 0.8em; color: #6b6158; margin-bottom: 1.6em; }
+.toc, .toc ol { list-style: none; margin: 0; padding: 0; }
+.toc li { text-align: left; margin: 0; }
+.toc ol { margin-left: 1.2em; }
+.toc .tp { font-size: 0.72em; color: #857868; font-variant-numeric: lining-nums; white-space: nowrap; }
+li.toc-vorwort, li.toc-einleitung { margin-top: 0.8em; }
+li.toc-teil { margin-top: 1.6em; }
+li.toc-teil > a { display: block; text-align: center; }
+li.toc-teil > .tp { display: none; }
+.toc-teil .toc-nr { display: block; font-variant: small-caps; letter-spacing: 0.16em; font-size: 0.85em; }
+.toc-teil .toc-titel { display: block; font-size: 1.05em; }
+li.toc-teil > ol { margin-left: 0; margin-top: 0.6em; }
+li.toc-abschnitt { margin-top: 1em; }
+li.toc-kapitel { margin-top: 0.45em; }
+li.toc-ua { font-size: 0.9em; }
